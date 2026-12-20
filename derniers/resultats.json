@@ -1,12 +1,12 @@
 {
-  "horodatage": "2026-12-19_0633",
+  "horodatage": "2026-12-20_1517",
   "paliers": [
     {
       "sym": "AAPL",
       "iid": 1001,
       "nom": "Apple",
       "valeur": 10289.82,
-      "poids": 5.485440379016976,
+      "poids": 5.48569246136984,
       "pru": 274.4769272182,
       "cours": 337.7002625999313,
       "gain": 23.034116573110296,
@@ -25,7 +25,7 @@
       "iid": 3302,
       "nom": "Xtrackers Artificial Intelligence &Big Data UCITS ETF 1C (EUR)",
       "valeur": 7671.18,
-      "poids": 4.089459342020312,
+      "poids": 4.089647272334316,
       "pru": 191.0884902447,
       "cours": 209.8500178223153,
       "gain": 9.818240519661892,
@@ -44,7 +44,7 @@
       "iid": 4102,
       "nom": "Cheniere Energy Inc",
       "valeur": 8694.48,
-      "poids": 4.634974340324273,
+      "poids": 4.635187339674634,
       "pru": 282.1019911711,
       "cours": 306.6203012178953,
       "gain": 8.691292799817397,
@@ -63,7 +63,7 @@
       "iid": 1004,
       "nom": "Microsoft",
       "valeur": 9436.99,
-      "poids": 5.030801899584192,
+      "poids": 5.031033089113567,
       "pru": 405.8390727694,
       "cours": 452.17041068827143,
       "gain": 11.416184647454376,
@@ -82,7 +82,7 @@
       "iid": 1545,
       "nom": "Northrop Grumman Corp",
       "valeur": 6579.06,
-      "poids": 3.507256820816635,
+      "poids": 3.5074179961262555,
       "pru": 536.7754320085,
       "cours": 560.6608279250606,
       "gain": 4.449793059117191,
@@ -101,7 +101,7 @@
       "iid": 6669,
       "nom": "DHT Holdings Inc",
       "valeur": 4158.04,
-      "poids": 2.2166258023529806,
+      "poids": 2.2167276669634894,
       "pru": 20.7051445054,
       "cours": 22.330036918854027,
       "gain": 7.847771422364369,
@@ -120,7 +120,7 @@
       "iid": 6688,
       "nom": "Equinor ASA-ADR",
       "valeur": 7368.63,
-      "poids": 3.9281717794903956,
+      "poids": 3.9283522978656236,
       "pru": 42.4406707214,
       "cours": 37.70004082542831,
       "gain": -11.17001643798552,
@@ -139,7 +139,7 @@
       "iid": 1032,
       "nom": "UnitedHealth",
       "valeur": 6531.14,
-      "poids": 3.481710960640024,
+      "poids": 3.481870961994575,
       "pru": 398.6302788151,
       "cours": 347.160193746424,
       "gain": -12.911734959438393,
@@ -158,7 +158,7 @@
       "iid": 1033,
       "nom": "Raytheon-Technologies",
       "valeur": 6294.81,
-      "poids": 3.3557248768433126,
+      "poids": 3.3558790885317222,
       "pru": 201.5463940025,
       "cours": 201.58019949388554,
       "gain": 0.01677305691965003,
@@ -177,7 +177,7 @@
       "iid": 4358,
       "nom": "Marvell Technology Group Ltd",
       "valeur": 10364.69,
-      "poids": 5.52535312007338,
+      "poids": 5.525607036608548,
       "pru": 177.0956630438,
       "cours": 175.16003302269928,
       "gain": -1.0929855581059522,
@@ -196,7 +196,7 @@
       "iid": 1497,
       "nom": "Valero Energy Corp",
       "valeur": 6096.36,
-      "poids": 3.2499323903648394,
+      "poids": 3.2500817403799718,
       "pru": 361.3447944435,
       "cours": 357.300096329515,
       "gain": -1.1193458923945965,
@@ -215,7 +215,7 @@
       "iid": 1002,
       "nom": "Alphabet",
       "valeur": 8703.01,
-      "poids": 4.639521631378249,
+      "poids": 4.639734839698492,
       "pru": 304.0363241242,
       "cours": 278.6100196345728,
       "gain": -8.362916688612664,
@@ -234,7 +234,7 @@
       "iid": 6862,
       "nom": "Scorpio Tankers Inc",
       "valeur": 5256.84,
-      "poids": 2.80238939087677,
+      "poids": 2.802518174139823,
       "pru": 82.9394362013,
       "cours": 79.30008642267886,
       "gain": -4.38796059547375,
@@ -253,7 +253,7 @@
       "iid": 8684,
       "nom": "TotalEnergies SE",
       "valeur": 6410.17,
-      "poids": 3.4172225903235676,
+      "poids": 3.417379628127519,
       "pru": 89.0031318619,
       "cours": 81.53004924589631,
       "gain": -8.396426574740268,
@@ -272,7 +272,7 @@
       "iid": 6791,
       "nom": "Nordic American Tankers Ltd",
       "valeur": 5720.9,
-      "poids": 3.0497769508425043,
+      "poids": 3.049917102753082,
       "pru": 7.0917532913,
       "cours": 6.800007909114409,
       "gain": -4.113868181842939,
@@ -291,7 +291,7 @@
       "iid": 4481,
       "nom": "Taiwan Semiconductor Manufacturing Co Ltd - ADR",
       "valeur": 4295.14,
-      "poids": 2.2897129774409053,
+      "poids": 2.2898182007584253,
       "pru": 412.6506262258,
       "cours": 354.5001397320545,
       "gain": -14.09194189903541,
@@ -310,7 +310,7 @@
       "iid": 6634,
       "nom": "Cameco Corp",
       "valeur": 4631.58,
-      "poids": 2.469067092587377,
+      "poids": 2.4691805580886084,
       "pru": 87.755,
       "cours": 67.76001731489808,
       "gain": -22.78500676326354,
@@ -329,7 +329,7 @@
       "iid": 9462,
       "nom": "Applied Optoelectronics Inc",
       "valeur": 2321.14,
-      "poids": 1.2373855987132392,
+      "poids": 1.2374424625293727,
       "pru": 91.3195165385,
       "cours": 35.38009981342048,
       "gain": -61.25680341452055,
@@ -347,12 +347,12 @@
       "sym": "GOLD",
       "iid": 18,
       "nom": "Gold (Non Expiry)",
-      "valeur": 8070.17,
-      "poids": 4.302158481249569,
+      "valeur": 8061.55,
+      "poids": 4.297760705430808,
       "pru": 4392.1695469997,
-      "cours": 3654.3004488751853,
-      "gain": -16.79964969996558,
-      "pnl": -1629.51,
+      "cours": 3650.401714537479,
+      "gain": -16.88841527005541,
+      "pnl": -1638.13,
       "regime": "HORS PALIERS",
       "palier": null,
       "prix_palier": null,
@@ -367,7 +367,7 @@
       "iid": 2175,
       "nom": "Samsung Electronics Co Ltd - GDR",
       "valeur": 7553.33,
-      "poids": 4.026634224703668,
+      "poids": 4.026819267901542,
       "pru": 3970.8498325389,
       "cours": 3334.00278344113,
       "gain": -16.038054219002785,
@@ -386,7 +386,7 @@
       "iid": 9459,
       "nom": "Fabrinet",
       "valeur": 6862.76,
-      "poids": 3.6584955631393496,
+      "poids": 3.6586636885961545,
       "pru": 366.8358592468,
       "cours": 387.33040040514436,
       "gain": 5.586842355167909,
@@ -405,7 +405,7 @@
       "iid": 15239,
       "nom": "SK hynix Inc ADR",
       "valeur": 7635.46,
-      "poids": 4.070417227548097,
+      "poids": 4.07060428278541,
       "pru": 129.8013835858,
       "cours": 132.28007983043784,
       "gain": 1.9096069519161762,
@@ -454,7 +454,7 @@
       "detenu": true,
       "groupe": "D",
       "croisements": [],
-      "graphique": "AAPL_2026-12-19_0633.png"
+      "graphique": "AAPL_2026-12-20_1517.png"
     },
     "XAIX": {
       "date": "2026-12-18",
@@ -488,7 +488,7 @@
       "detenu": true,
       "groupe": "D",
       "croisements": [],
-      "graphique": "XAIX_2026-12-19_0633.png"
+      "graphique": "XAIX_2026-12-20_1517.png"
     },
     "LNG": {
       "date": "2026-12-18",
@@ -523,7 +523,7 @@
       "detenu": true,
       "groupe": "D",
       "croisements": [],
-      "graphique": "LNG_2026-12-19_0633.png"
+      "graphique": "LNG_2026-12-20_1517.png"
     },
     "MSFT": {
       "date": "2026-12-18",
@@ -560,7 +560,7 @@
       "croisements": [
         "passe AU-DESSUS de la MM200"
       ],
-      "graphique": "MSFT_2026-12-19_0633.png"
+      "graphique": "MSFT_2026-12-20_1517.png"
     },
     "NOC": {
       "date": "2026-12-18",
@@ -598,7 +598,7 @@
         "passe AU-DESSUS de la MM50",
         "passe AU-DESSUS de la MM200"
       ],
-      "graphique": "NOC_2026-12-19_0633.png"
+      "graphique": "NOC_2026-12-20_1517.png"
     },
     "DHT": {
       "date": "2026-12-18",
@@ -611,15 +611,15 @@
       "vs_bas": 92.13,
       "p5": 3.62,
       "p20": 3.91,
-      "p60": 3.05,
+      "p60": 4.88,
       "mm20": 21.67,
-      "mm50": 22.58,
-      "mm200": 19.74,
+      "mm50": 22.66,
+      "mm200": 19.73,
       "a20": true,
       "a50": false,
       "a200": true,
       "pente20": -0.96,
-      "rsi": 53.76,
+      "rsi": 53.59,
       "bas10": 19.25,
       "bas10_30": 19.25,
       "n": 250,
@@ -633,7 +633,7 @@
       "detenu": true,
       "groupe": "D",
       "croisements": [],
-      "graphique": "DHT_2026-12-19_0633.png"
+      "graphique": "DHT_2026-12-20_1517.png"
     },
     "EQNR": {
       "date": "2026-12-18",
@@ -668,7 +668,7 @@
       "detenu": true,
       "groupe": "D",
       "croisements": [],
-      "graphique": "EQNR_2026-12-19_0633.png"
+      "graphique": "EQNR_2026-12-20_1517.png"
     },
     "UNH": {
       "date": "2026-12-18",
@@ -703,7 +703,7 @@
       "detenu": true,
       "groupe": "D",
       "croisements": [],
-      "graphique": "UNH_2026-12-19_0633.png"
+      "graphique": "UNH_2026-12-20_1517.png"
     },
     "RTX": {
       "date": "2026-12-18",
@@ -738,7 +738,7 @@
       "detenu": true,
       "groupe": "D",
       "croisements": [],
-      "graphique": "RTX_2026-12-19_0633.png"
+      "graphique": "RTX_2026-12-20_1517.png"
     },
     "MRVL": {
       "date": "2026-12-18",
@@ -767,13 +767,13 @@
       "atr14": 12.92,
       "plus_haut_cloture_20j": 175.16,
       "stop_suiveur_indicatif": 142.86,
-      "vol_5_50": 0.71,
+      "vol_5_50": 0.7,
       "verdict": "REBOND FRAGILE",
       "iid": 4358,
       "detenu": true,
       "groupe": "D",
       "croisements": [],
-      "graphique": "MRVL_2026-12-19_0633.png"
+      "graphique": "MRVL_2026-12-20_1517.png"
     },
     "VLO": {
       "date": "2026-12-18",
@@ -808,7 +808,7 @@
       "detenu": true,
       "groupe": "D",
       "croisements": [],
-      "graphique": "VLO_2026-12-19_0633.png"
+      "graphique": "VLO_2026-12-20_1517.png"
     },
     "GOOG": {
       "date": "2026-12-18",
@@ -843,7 +843,7 @@
       "detenu": true,
       "groupe": "D",
       "croisements": [],
-      "graphique": "GOOG_2026-12-19_0633.png"
+      "graphique": "GOOG_2026-12-20_1517.png"
     },
     "STNG": {
       "date": "2026-12-18",
@@ -856,15 +856,15 @@
       "vs_bas": 62.34,
       "p5": 2.91,
       "p20": 0.66,
-      "p60": -2.14,
+      "p60": -2.1,
       "mm20": 78.05,
-      "mm50": 81.59,
-      "mm200": 78.89,
+      "mm50": 81.75,
+      "mm200": 78.88,
       "a20": true,
       "a50": false,
       "a200": true,
       "pente20": -2.01,
-      "rsi": 51.41,
+      "rsi": 51.31,
       "bas10": 70.0,
       "bas10_30": 76.0,
       "n": 250,
@@ -872,7 +872,7 @@
       "atr14": 3.64,
       "plus_haut_cloture_20j": 81.0,
       "stop_suiveur_indicatif": 71.89,
-      "vol_5_50": 1.08,
+      "vol_5_50": 1.05,
       "verdict": "REBOND FRAGILE",
       "iid": 6862,
       "detenu": true,
@@ -880,7 +880,7 @@
       "croisements": [
         "passe AU-DESSUS de la MM200"
       ],
-      "graphique": "STNG_2026-12-19_0633.png"
+      "graphique": "STNG_2026-12-20_1517.png"
     },
     "TTE": {
       "date": "2026-12-18",
@@ -893,15 +893,15 @@
       "vs_bas": 31.42,
       "p5": -0.33,
       "p20": -5.44,
-      "p60": -11.27,
+      "p60": -11.05,
       "mm20": 84.7,
-      "mm50": 87.98,
-      "mm200": 87.09,
+      "mm50": 87.94,
+      "mm200": 87.05,
       "a20": false,
       "a50": false,
       "a200": false,
       "pente20": -2.46,
-      "rsi": 38.5,
+      "rsi": 38.51,
       "bas10": 78.19,
       "bas10_30": 83.81,
       "n": 250,
@@ -909,13 +909,13 @@
       "atr14": 2.1,
       "plus_haut_cloture_20j": 89.14,
       "stop_suiveur_indicatif": 83.89,
-      "vol_5_50": 0.84,
+      "vol_5_50": 0.81,
       "verdict": "BAISSIER",
       "iid": 8684,
       "detenu": true,
       "groupe": "D",
       "croisements": [],
-      "graphique": "TTE_2026-12-19_0633.png"
+      "graphique": "TTE_2026-12-20_1517.png"
     },
     "NAT": {
       "date": "2026-12-18",
@@ -952,7 +952,7 @@
       "croisements": [
         "passe AU-DESSUS de la MM200"
       ],
-      "graphique": "NAT_2026-12-19_0633.png"
+      "graphique": "NAT_2026-12-20_1517.png"
     },
     "TSM": {
       "date": "2026-12-18",
@@ -987,7 +987,7 @@
       "detenu": true,
       "groupe": "D",
       "croisements": [],
-      "graphique": "TSM_2026-12-19_0633.png"
+      "graphique": "TSM_2026-12-20_1517.png"
     },
     "CCJ": {
       "date": "2026-12-18",
@@ -1000,15 +1000,15 @@
       "vs_bas": 19.4,
       "p5": 6.68,
       "p20": 10.36,
-      "p60": -23.14,
+      "p60": -25.39,
       "mm20": 64.27,
-      "mm50": 71.48,
-      "mm200": 95.26,
+      "mm50": 71.79,
+      "mm200": 95.5,
       "a20": true,
       "a50": false,
       "a200": false,
       "pente20": 0.1,
-      "rsi": 52.12,
+      "rsi": 51.89,
       "bas10": 60.0,
       "bas10_30": 56.75,
       "n": 250,
@@ -1016,13 +1016,13 @@
       "atr14": 3.01,
       "plus_haut_cloture_20j": 68.05,
       "stop_suiveur_indicatif": 60.54,
-      "vol_5_50": 0.34,
+      "vol_5_50": 0.35,
       "verdict": "REBOND FRAGILE",
       "iid": 6634,
       "detenu": true,
       "groupe": "D",
       "croisements": [],
-      "graphique": "CCJ_2026-12-19_0633.png"
+      "graphique": "CCJ_2026-12-20_1517.png"
     },
     "AAOI": {
       "date": "2026-12-18",
@@ -1057,62 +1057,62 @@
       "detenu": true,
       "groupe": "D",
       "croisements": [],
-      "graphique": "AAOI_2026-12-19_0633.png"
+      "graphique": "AAOI_2026-12-20_1517.png"
     },
     "GOLD": {
-      "date": "2026-12-19",
-      "cours": 3654.3,
+      "date": "2026-12-20",
+      "cours": 3650.4,
       "plus_haut": 5418.34,
       "date_plus_haut": "2026-03-02",
       "plus_bas": 3426.48,
       "date_plus_bas": "2026-11-25",
-      "vs_haut": -32.56,
-      "vs_bas": 6.65,
-      "p5": -0.29,
-      "p20": 0.07,
-      "p60": -11.41,
-      "mm20": 3713.24,
-      "mm50": 3775.98,
-      "mm200": 4154.96,
+      "vs_haut": -32.63,
+      "vs_bas": 6.53,
+      "p5": -1.44,
+      "p20": 0.63,
+      "p60": -9.29,
+      "mm20": 3714.25,
+      "mm50": 3771.32,
+      "mm200": 4147.2,
       "a20": false,
       "a50": false,
       "a200": false,
-      "pente20": 0.34,
-      "rsi": 43.7,
+      "pente20": 0.22,
+      "rsi": 43.41,
       "bas10": 3613.64,
       "bas10_30": 3426.48,
       "n": 250,
       "creux_montants": true,
-      "atr14": 70.42,
+      "atr14": 69.4,
       "plus_haut_cloture_20j": 3832.65,
-      "stop_suiveur_indicatif": 3656.59,
+      "stop_suiveur_indicatif": 3659.15,
       "verdict": "BAISSIER",
       "iid": 18,
       "detenu": true,
       "groupe": "D",
       "croisements": [],
-      "graphique": "GOLD_2026-12-19_0633.png"
+      "graphique": "GOLD_2026-12-20_1517.png"
     },
     "SMSN.L": {
       "date": "2026-12-18",
       "cours": 3334.0,
       "plus_haut": 6045.0,
       "date_plus_haut": "2026-06-03",
-      "plus_bas": 1827.25,
-      "date_plus_bas": "2025-12-22",
+      "plus_bas": 1748.37,
+      "date_plus_bas": "2025-12-19",
       "vs_haut": -44.85,
-      "vs_bas": 82.46,
+      "vs_bas": 90.69,
       "p5": -2.91,
       "p20": 2.96,
-      "p60": -34.43,
+      "p60": -32.62,
       "mm20": 3443.4,
-      "mm50": 3759.96,
-      "mm200": 4287.59,
+      "mm50": 3783.4,
+      "mm200": 4285.16,
       "a20": false,
       "a50": false,
       "a200": false,
       "pente20": -1.43,
-      "rsi": 44.1,
+      "rsi": 44.0,
       "bas10": 3180.0,
       "bas10_30": 2964.0,
       "n": 250,
@@ -1120,13 +1120,13 @@
       "atr14": 177.43,
       "plus_haut_cloture_20j": 3860.0,
       "stop_suiveur_indicatif": 3416.43,
-      "vol_5_50": 0.88,
+      "vol_5_50": 0.89,
       "verdict": "BAISSIER",
       "iid": 2175,
       "detenu": true,
       "groupe": "D",
       "croisements": [],
-      "graphique": "SMSN.L_2026-12-19_0633.png"
+      "graphique": "SMSN.L_2026-12-20_1517.png"
     },
     "FN": {
       "date": "2026-12-18",
@@ -1161,7 +1161,7 @@
       "detenu": true,
       "groupe": "D",
       "croisements": [],
-      "graphique": "FN_2026-12-19_0633.png"
+      "graphique": "FN_2026-12-20_1517.png"
     },
     "SKHY": {
       "date": "2026-12-18",
@@ -1174,18 +1174,18 @@
       "vs_bas": 29.81,
       "p5": 2.68,
       "p20": 10.99,
-      "p60": -29.01,
+      "p60": -30.11,
       "mm20": 125.53,
-      "mm50": 134.82,
+      "mm50": 135.68,
       "mm200": null,
       "a20": true,
       "a50": false,
       "a200": null,
       "pente20": 0.73,
-      "rsi": 51.35,
+      "rsi": 51.21,
       "bas10": 115.2,
       "bas10_30": 101.9,
-      "n": 114,
+      "n": 113,
       "creux_montants": true,
       "atr14": 9.33,
       "plus_haut_cloture_20j": 140.59,
@@ -1196,7 +1196,7 @@
       "detenu": true,
       "groupe": "D",
       "croisements": [],
-      "graphique": "SKHY_2026-12-19_0633.png"
+      "graphique": "SKHY_2026-12-20_1517.png"
     },
     "LITE": {
       "date": "2026-12-18",
@@ -1231,7 +1231,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "LITE_2026-12-19_0633.png"
+      "graphique": "LITE_2026-12-20_1517.png"
     },
     "ANET": {
       "date": "2026-12-18",
@@ -1266,7 +1266,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "ANET_2026-12-19_0633.png"
+      "graphique": "ANET_2026-12-20_1517.png"
     },
     "IONQ": {
       "date": "2026-12-18",
@@ -1301,7 +1301,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "IONQ_2026-12-19_0633.png"
+      "graphique": "IONQ_2026-12-20_1517.png"
     },
     "VKTX": {
       "date": "2026-12-18",
@@ -1336,7 +1336,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "VKTX_2026-12-19_0633.png"
+      "graphique": "VKTX_2026-12-20_1517.png"
     },
     "OKLO": {
       "date": "2026-12-18",
@@ -1371,7 +1371,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "OKLO_2026-12-19_0633.png"
+      "graphique": "OKLO_2026-12-20_1517.png"
     },
     "SMR": {
       "date": "2026-12-18",
@@ -1406,7 +1406,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "SMR_2026-12-19_0633.png"
+      "graphique": "SMR_2026-12-20_1517.png"
     },
     "UEC": {
       "date": "2026-12-18",
@@ -1419,15 +1419,15 @@
       "vs_bas": 15.92,
       "p5": 10.29,
       "p20": -1.22,
-      "p60": -39.96,
+      "p60": -42.86,
       "mm20": 5.72,
-      "mm50": 6.75,
-      "mm200": 10.73,
+      "mm50": 6.79,
+      "mm200": 10.77,
       "a20": false,
       "a50": false,
       "a200": false,
       "pente20": -3.26,
-      "rsi": 44.91,
+      "rsi": 44.81,
       "bas10": 4.9,
       "bas10_30": 5.16,
       "n": 250,
@@ -1441,7 +1441,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "UEC_2026-12-19_0633.png"
+      "graphique": "UEC_2026-12-20_1517.png"
     },
     "MP": {
       "date": "2026-12-18",
@@ -1454,29 +1454,29 @@
       "vs_bas": 10.94,
       "p5": -0.31,
       "p20": -4.31,
-      "p60": -28.79,
+      "p60": -28.2,
       "mm20": 36.29,
-      "mm50": 37.72,
-      "mm200": 50.81,
+      "mm50": 37.93,
+      "mm200": 50.93,
       "a20": false,
       "a50": false,
       "a200": false,
       "pente20": -1.92,
-      "rsi": 45.91,
+      "rsi": 45.8,
       "bas10": 31.63,
-      "bas10_30": 33.01,
+      "bas10_30": 31.88,
       "n": 250,
       "creux_montants": false,
       "atr14": 2.74,
       "plus_haut_cloture_20j": 41.8,
       "stop_suiveur_indicatif": 34.96,
-      "vol_5_50": 0.72,
+      "vol_5_50": 0.73,
       "verdict": "BAISSIER",
       "iid": 8886,
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "MP_2026-12-19_0633.png"
+      "graphique": "MP_2026-12-20_1517.png"
     },
     "1211.HK": {
       "date": "2026-12-18",
@@ -1511,7 +1511,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "1211.HK_2026-12-19_0633.png"
+      "graphique": "1211.HK_2026-12-20_1517.png"
     },
     "9863.HK": {
       "date": "2026-12-18",
@@ -1546,7 +1546,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "9863.HK_2026-12-19_0633.png"
+      "graphique": "9863.HK_2026-12-20_1517.png"
     },
     "0175.HK": {
       "date": "2026-12-18",
@@ -1581,7 +1581,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "0175.HK_2026-12-19_0633.png"
+      "graphique": "0175.HK_2026-12-20_1517.png"
     },
     "1810.HK": {
       "date": "2026-12-18",
@@ -1616,7 +1616,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "1810.HK_2026-12-19_0633.png"
+      "graphique": "1810.HK_2026-12-20_1517.png"
     },
     "XPEV": {
       "date": "2026-12-18",
@@ -1653,7 +1653,7 @@
       "croisements": [
         "passe AU-DESSUS de la MM50"
       ],
-      "graphique": "XPEV_2026-12-19_0633.png"
+      "graphique": "XPEV_2026-12-20_1517.png"
     },
     "NIO": {
       "date": "2026-12-18",
@@ -1688,7 +1688,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "NIO_2026-12-19_0633.png"
+      "graphique": "NIO_2026-12-20_1517.png"
     },
     "LI": {
       "date": "2026-12-18",
@@ -1701,15 +1701,15 @@
       "vs_bas": 13.3,
       "p5": 1.66,
       "p20": 3.83,
-      "p60": -0.77,
+      "p60": -0.26,
       "mm20": 11.38,
-      "mm50": 11.49,
-      "mm200": 13.78,
+      "mm50": 11.46,
+      "mm200": 13.81,
       "a20": true,
       "a50": true,
       "a200": false,
       "pente20": 0.02,
-      "rsi": 53.06,
+      "rsi": 53.19,
       "bas10": 10.3,
       "bas10_30": 10.35,
       "n": 250,
@@ -1717,7 +1717,7 @@
       "atr14": 0.53,
       "plus_haut_cloture_20j": 12.41,
       "stop_suiveur_indicatif": 11.09,
-      "vol_5_50": 0.96,
+      "vol_5_50": 0.98,
       "verdict": "BAISSIER",
       "iid": 6457,
       "detenu": false,
@@ -1725,7 +1725,7 @@
       "croisements": [
         "passe AU-DESSUS de la MM50"
       ],
-      "graphique": "LI_2026-12-19_0633.png"
+      "graphique": "LI_2026-12-20_1517.png"
     },
     "2333.HK": {
       "date": "2026-12-18",
@@ -1760,7 +1760,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "2333.HK_2026-12-19_0633.png"
+      "graphique": "2333.HK_2026-12-20_1517.png"
     },
     "3750.HK": {
       "date": "2026-12-18",
@@ -1795,7 +1795,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "3750.HK_2026-12-19_0633.png"
+      "graphique": "3750.HK_2026-12-20_1517.png"
     },
     "3808.HK": {
       "date": "2026-12-18",
@@ -1830,7 +1830,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "3808.HK_2026-12-19_0633.png"
+      "graphique": "3808.HK_2026-12-20_1517.png"
     },
     "1157.HK": {
       "date": "2026-12-18",
@@ -1865,7 +1865,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "1157.HK_2026-12-19_0633.png"
+      "graphique": "1157.HK_2026-12-20_1517.png"
     },
     "2338.HK": {
       "date": "2026-12-18",
@@ -1900,7 +1900,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "2338.HK_2026-12-19_0633.png"
+      "graphique": "2338.HK_2026-12-20_1517.png"
     },
     "1766.HK": {
       "date": "2026-12-18",
@@ -1935,7 +1935,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "1766.HK_2026-12-19_0633.png"
+      "graphique": "1766.HK_2026-12-20_1517.png"
     },
     "1919.HK": {
       "date": "2026-12-18",
@@ -1972,7 +1972,7 @@
       "croisements": [
         "passe AU-DESSUS de la MM50"
       ],
-      "graphique": "1919.HK_2026-12-19_0633.png"
+      "graphique": "1919.HK_2026-12-20_1517.png"
     },
     "0144.HK": {
       "date": "2026-12-18",
@@ -2007,7 +2007,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "0144.HK_2026-12-19_0633.png"
+      "graphique": "0144.HK_2026-12-20_1517.png"
     },
     "0763.HK": {
       "date": "2026-12-18",
@@ -2042,7 +2042,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "0763.HK_2026-12-19_0633.png"
+      "graphique": "0763.HK_2026-12-20_1517.png"
     },
     "0300.HK": {
       "date": "2026-12-18",
@@ -2077,7 +2077,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "0300.HK_2026-12-19_0633.png"
+      "graphique": "0300.HK_2026-12-20_1517.png"
     },
     "6690.HK": {
       "date": "2026-12-18",
@@ -2112,7 +2112,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "6690.HK_2026-12-19_0633.png"
+      "graphique": "6690.HK_2026-12-20_1517.png"
     },
     "MNSO": {
       "date": "2026-12-18",
@@ -2125,15 +2125,15 @@
       "vs_bas": 12.94,
       "p5": -4.67,
       "p20": -9.09,
-      "p60": 7.62,
+      "p60": 7.02,
       "mm20": 9.88,
-      "mm50": 10.24,
-      "mm200": 12.23,
+      "mm50": 10.2,
+      "mm200": 12.26,
       "a20": false,
       "a50": false,
       "a200": false,
       "pente20": -3.8,
-      "rsi": 44.36,
+      "rsi": 44.51,
       "bas10": 9.0,
       "bas10_30": 9.44,
       "n": 250,
@@ -2147,7 +2147,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "MNSO_2026-12-19_0633.png"
+      "graphique": "MNSO_2026-12-20_1517.png"
     },
     "2020.HK": {
       "date": "2026-12-18",
@@ -2184,7 +2184,7 @@
       "croisements": [
         "passe AU-DESSUS de la MM50"
       ],
-      "graphique": "2020.HK_2026-12-19_0633.png"
+      "graphique": "2020.HK_2026-12-20_1517.png"
     },
     "PDD": {
       "date": "2026-12-18",
@@ -2221,7 +2221,7 @@
       "croisements": [
         "passe AU-DESSUS de la MM200"
       ],
-      "graphique": "PDD_2026-12-19_0633.png"
+      "graphique": "PDD_2026-12-20_1517.png"
     },
     "BABA": {
       "date": "2026-12-18",
@@ -2256,7 +2256,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "BABA_2026-12-19_0633.png"
+      "graphique": "BABA_2026-12-20_1517.png"
     },
     "JKS": {
       "date": "2026-12-18",
@@ -2291,7 +2291,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "JKS_2026-12-19_0633.png"
+      "graphique": "JKS_2026-12-20_1517.png"
     },
     "3311.HK": {
       "date": "2026-12-18",
@@ -2326,7 +2326,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "3311.HK_2026-12-19_0633.png"
+      "graphique": "3311.HK_2026-12-20_1517.png"
     },
     "MCHI": {
       "date": "2026-12-18",
@@ -2361,7 +2361,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "MCHI_2026-12-19_0633.png"
+      "graphique": "MCHI_2026-12-20_1517.png"
     },
     "FXI": {
       "date": "2026-12-18",
@@ -2374,15 +2374,15 @@
       "vs_bas": 2.55,
       "p5": -2.77,
       "p20": -3.84,
-      "p60": -10.69,
+      "p60": -10.97,
       "mm20": 31.18,
-      "mm50": 32.54,
-      "mm200": 34.55,
+      "mm50": 32.51,
+      "mm200": 34.56,
       "a20": false,
       "a50": false,
       "a200": false,
       "pente20": -1.8,
-      "rsi": 37.92,
+      "rsi": 38.15,
       "bas10": 29.83,
       "bas10_30": 30.44,
       "n": 250,
@@ -2390,13 +2390,13 @@
       "atr14": 0.55,
       "plus_haut_cloture_20j": 31.99,
       "stop_suiveur_indicatif": 30.63,
-      "vol_5_50": 1.29,
+      "vol_5_50": 1.3,
       "verdict": "BAISSIER",
       "iid": 3010,
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "FXI_2026-12-19_0633.png"
+      "graphique": "FXI_2026-12-20_1517.png"
     },
     "KWEB": {
       "date": "2026-12-18",
@@ -2431,7 +2431,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "KWEB_2026-12-19_0633.png"
+      "graphique": "KWEB_2026-12-20_1517.png"
     },
     "2800.HK": {
       "date": "2026-12-18",
@@ -2466,7 +2466,7 @@
       "detenu": false,
       "groupe": "C",
       "croisements": [],
-      "graphique": "2800.HK_2026-12-19_0633.png"
+      "graphique": "2800.HK_2026-12-20_1517.png"
     },
     "CEG": {
       "date": "2026-12-18",
@@ -2503,7 +2503,7 @@
       "croisements": [
         "passe AU-DESSUS de la MM200"
       ],
-      "graphique": "CEG_2026-12-19_0633.png"
+      "graphique": "CEG_2026-12-20_1517.png"
     },
     "VRT": {
       "date": "2026-12-18",
@@ -2538,7 +2538,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "VRT_2026-12-19_0633.png"
+      "graphique": "VRT_2026-12-20_1517.png"
     },
     "ETN": {
       "date": "2026-12-18",
@@ -2573,7 +2573,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "ETN_2026-12-19_0633.png"
+      "graphique": "ETN_2026-12-20_1517.png"
     },
     "NVDA": {
       "date": "2026-12-18",
@@ -2608,7 +2608,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "NVDA_2026-12-19_0633.png"
+      "graphique": "NVDA_2026-12-20_1517.png"
     },
     "CRDO": {
       "date": "2026-12-18",
@@ -2643,7 +2643,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "CRDO_2026-12-19_0633.png"
+      "graphique": "CRDO_2026-12-20_1517.png"
     },
     "COHR": {
       "date": "2026-12-18",
@@ -2678,7 +2678,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "COHR_2026-12-19_0633.png"
+      "graphique": "COHR_2026-12-20_1517.png"
     },
     "HO.PA": {
       "date": "2026-12-18",
@@ -2713,7 +2713,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "HO.PA_2026-12-19_0633.png"
+      "graphique": "HO.PA_2026-12-20_1517.png"
     },
     "XLF": {
       "date": "2026-12-18",
@@ -2750,7 +2750,7 @@
       "croisements": [
         "passe AU-DESSUS de la MM200"
       ],
-      "graphique": "XLF_2026-12-19_0633.png"
+      "graphique": "XLF_2026-12-20_1517.png"
     },
     "VG": {
       "date": "2026-12-18",
@@ -2785,7 +2785,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "VG_2026-12-19_0633.png"
+      "graphique": "VG_2026-12-20_1517.png"
     },
     "CELH": {
       "date": "2026-12-18",
@@ -2820,7 +2820,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "CELH_2026-12-19_0633.png"
+      "graphique": "CELH_2026-12-20_1517.png"
     },
     "FRO": {
       "date": "2026-12-18",
@@ -2855,7 +2855,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "FRO_2026-12-19_0633.png"
+      "graphique": "FRO_2026-12-20_1517.png"
     },
     "REMX": {
       "date": "2026-12-18",
@@ -2868,15 +2868,15 @@
       "vs_bas": 11.34,
       "p5": 4.01,
       "p20": 3.7,
-      "p60": -31.33,
+      "p60": -33.16,
       "mm20": 45.12,
-      "mm50": 49.24,
-      "mm200": 75.61,
+      "mm50": 49.43,
+      "mm200": 75.85,
       "a20": true,
       "a50": false,
       "a200": false,
       "pente20": -1.01,
-      "rsi": 47.57,
+      "rsi": 47.46,
       "bas10": 42.56,
       "bas10_30": 41.26,
       "n": 250,
@@ -2884,13 +2884,13 @@
       "atr14": 1.89,
       "plus_haut_cloture_20j": 49.04,
       "stop_suiveur_indicatif": 44.3,
-      "vol_5_50": 0.96,
+      "vol_5_50": 0.95,
       "verdict": "REBOND FRAGILE",
       "iid": 10853,
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "REMX_2026-12-19_0633.png"
+      "graphique": "REMX_2026-12-20_1517.png"
     },
     "RGTI": {
       "date": "2026-12-18",
@@ -2925,7 +2925,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "RGTI_2026-12-19_0633.png"
+      "graphique": "RGTI_2026-12-20_1517.png"
     },
     "RR": {
       "date": "2026-12-18",
@@ -2960,7 +2960,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "RR_2026-12-19_0633.png"
+      "graphique": "RR_2026-12-20_1517.png"
     },
     "INTC": {
       "date": "2026-12-18",
@@ -2995,42 +2995,44 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "INTC_2026-12-19_0633.png"
+      "graphique": "INTC_2026-12-20_1517.png"
     },
     "SAOC": {
-      "date": "2026-12-17",
-      "cours": 26.04,
+      "date": "2026-12-20",
+      "cours": 26.16,
       "plus_haut": 27.94,
       "date_plus_haut": "2026-04-30",
       "plus_bas": 23.25,
       "date_plus_bas": "2026-01-05",
-      "vs_haut": -6.8,
-      "vs_bas": 12.0,
-      "p5": -2.91,
-      "p20": -1.29,
-      "p60": 1.4,
-      "mm20": 26.47,
+      "vs_haut": -6.37,
+      "vs_bas": 12.52,
+      "p5": -1.51,
+      "p20": -0.61,
+      "p60": 1.79,
+      "mm20": 26.46,
       "mm50": 26.12,
       "mm200": 26.51,
       "a20": false,
-      "a50": false,
+      "a50": true,
       "a200": false,
-      "pente20": -0.25,
-      "rsi": 41.58,
+      "pente20": -0.31,
+      "rsi": 45.13,
       "bas10": 25.82,
       "bas10_30": 25.46,
       "n": 250,
       "creux_montants": true,
-      "atr14": 0.22,
+      "atr14": 0.23,
       "plus_haut_cloture_20j": 26.9,
-      "stop_suiveur_indicatif": 26.34,
-      "vol_5_50": 0.64,
-      "verdict": "BAISSIER",
+      "stop_suiveur_indicatif": 26.32,
+      "vol_5_50": 0.68,
+      "verdict": "STABILISATION",
       "iid": 8000,
       "detenu": false,
       "groupe": "H",
-      "croisements": [],
-      "graphique": "SAOC_2026-12-19_0633.png"
+      "croisements": [
+        "passe AU-DESSUS de la MM50"
+      ],
+      "graphique": "SAOC_2026-12-20_1517.png"
     },
     "TLN": {
       "date": "2026-12-18",
@@ -3065,7 +3067,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "TLN_2026-12-19_0633.png"
+      "graphique": "TLN_2026-12-20_1517.png"
     },
     "SOXX": {
       "date": "2026-12-18",
@@ -3100,7 +3102,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "SOXX_2026-12-19_0633.png"
+      "graphique": "SOXX_2026-12-20_1517.png"
     },
     "KLIC": {
       "date": "2026-12-18",
@@ -3135,7 +3137,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "KLIC_2026-12-19_0633.png"
+      "graphique": "KLIC_2026-12-20_1517.png"
     },
     "JPM": {
       "date": "2026-12-18",
@@ -3164,13 +3166,13 @@
       "atr14": 8.98,
       "plus_haut_cloture_20j": 325.0,
       "stop_suiveur_indicatif": 302.56,
-      "vol_5_50": 0.8,
+      "vol_5_50": 0.81,
       "verdict": "BAISSIER",
       "iid": 1023,
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "JPM_2026-12-19_0633.png"
+      "graphique": "JPM_2026-12-20_1517.png"
     },
     "AMZN": {
       "date": "2026-12-18",
@@ -3205,7 +3207,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "AMZN_2026-12-19_0633.png"
+      "graphique": "AMZN_2026-12-20_1517.png"
     },
     "AVGO": {
       "date": "2026-12-18",
@@ -3240,7 +3242,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "AVGO_2026-12-19_0633.png"
+      "graphique": "AVGO_2026-12-20_1517.png"
     },
     "AMD": {
       "date": "2026-12-18",
@@ -3275,7 +3277,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "AMD_2026-12-19_0633.png"
+      "graphique": "AMD_2026-12-20_1517.png"
     },
     "9618.HK": {
       "date": "2026-12-18",
@@ -3310,7 +3312,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "9618.HK_2026-12-19_0633.png"
+      "graphique": "9618.HK_2026-12-20_1517.png"
     },
     "9866.HK": {
       "date": "2026-12-18",
@@ -3345,7 +3347,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "9866.HK_2026-12-19_0633.png"
+      "graphique": "9866.HK_2026-12-20_1517.png"
     },
     "SOI.PA": {
       "date": "2026-12-18",
@@ -3382,7 +3384,7 @@
       "croisements": [
         "passe SOUS la MM200"
       ],
-      "graphique": "SOI.PA_2026-12-19_0633.png"
+      "graphique": "SOI.PA_2026-12-20_1517.png"
     },
     "CBRS": {
       "date": "2026-12-18",
@@ -3417,7 +3419,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "CBRS_2026-12-19_0633.png"
+      "graphique": "CBRS_2026-12-20_1517.png"
     },
     "GEV": {
       "date": "2026-12-18",
@@ -3454,7 +3456,7 @@
       "croisements": [
         "passe AU-DESSUS de la MM50"
       ],
-      "graphique": "GEV_2026-12-19_0633.png"
+      "graphique": "GEV_2026-12-20_1517.png"
     },
     "ISRG": {
       "date": "2026-12-18",
@@ -3489,7 +3491,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "ISRG_2026-12-19_0633.png"
+      "graphique": "ISRG_2026-12-20_1517.png"
     },
     "SYM": {
       "date": "2026-12-18",
@@ -3524,7 +3526,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "SYM_2026-12-19_0633.png"
+      "graphique": "SYM_2026-12-20_1517.png"
     },
     "PLTR": {
       "date": "2026-12-18",
@@ -3559,7 +3561,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "PLTR_2026-12-19_0633.png"
+      "graphique": "PLTR_2026-12-20_1517.png"
     },
     "AIR.PA": {
       "date": "2026-12-18",
@@ -3596,7 +3598,7 @@
       "croisements": [
         "passe AU-DESSUS de la MM50"
       ],
-      "graphique": "AIR.PA_2026-12-19_0633.png"
+      "graphique": "AIR.PA_2026-12-20_1517.png"
     },
     "EXA.PA": {
       "date": "2026-12-18",
@@ -3631,7 +3633,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "EXA.PA_2026-12-19_0633.png"
+      "graphique": "EXA.PA_2026-12-20_1517.png"
     },
     "RHM.DE": {
       "date": "2026-12-18",
@@ -3666,7 +3668,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "RHM.DE_2026-12-19_0633.png"
+      "graphique": "RHM.DE_2026-12-20_1517.png"
     },
     "XOM": {
       "date": "2026-12-18",
@@ -3701,7 +3703,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "XOM_2026-12-19_0633.png"
+      "graphique": "XOM_2026-12-20_1517.png"
     },
     "CVX.US": {
       "date": "2026-12-18",
@@ -3738,7 +3740,7 @@
       "croisements": [
         "passe AU-DESSUS de la MM200"
       ],
-      "graphique": "CVX.US_2026-12-19_0633.png"
+      "graphique": "CVX.US_2026-12-20_1517.png"
     },
     "LMT": {
       "date": "2026-12-18",
@@ -3775,7 +3777,7 @@
       "croisements": [
         "passe AU-DESSUS de la MM50"
       ],
-      "graphique": "LMT_2026-12-19_0633.png"
+      "graphique": "LMT_2026-12-20_1517.png"
     },
     "HON": {
       "date": "2026-12-18",
@@ -3810,7 +3812,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "HON_2026-12-19_0633.png"
+      "graphique": "HON_2026-12-20_1517.png"
     },
     "VRTX": {
       "date": "2026-12-18",
@@ -3845,7 +3847,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "VRTX_2026-12-19_0633.png"
+      "graphique": "VRTX_2026-12-20_1517.png"
     },
     "EQT": {
       "date": "2026-12-18",
@@ -3880,7 +3882,7 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "EQT_2026-12-19_0633.png"
+      "graphique": "EQT_2026-12-20_1517.png"
     },
     "SEDG": {
       "date": "2026-12-18",
@@ -3915,12 +3917,11 @@
       "detenu": false,
       "groupe": "H",
       "croisements": [],
-      "graphique": "SEDG_2026-12-19_0633.png"
+      "graphique": "SEDG_2026-12-20_1517.png"
     }
   },
   "alertes": [
     "VRT : 191.69 SOUS sa zone 240.0-255.0",
-    "LITE : 691.36 SOUS son seuil de seuil 700.0 (-1.2 %)",
     "CRDO : 102.36 SOUS son seuil de seuil 160.0 (-36.0 %)",
     "CCJ : 67.76 SOUS sa zone 85.0-95.0",
     "AAOI : 35.38 SOUS sa zone 80.0-100.0",
@@ -3940,6 +3941,7 @@
     "PDD [C] : passe AU-DESSUS de la MM200 à la dernière clôture (87.48)",
     "CEG [H] : passe AU-DESSUS de la MM200 à la dernière clôture (273.7)",
     "XLF [H] : passe AU-DESSUS de la MM200 à la dernière clôture (54.89)",
+    "SAOC [H] : passe AU-DESSUS de la MM50 à la dernière clôture (26.16)",
     "SOI.PA [H] : passe SOUS la MM200 à la dernière clôture (115.0)",
     "GEV [H] : passe AU-DESSUS de la MM50 à la dernière clôture (818.13)",
     "AIR.PA [H] : passe AU-DESSUS de la MM50 à la dernière clôture (199.3)",
