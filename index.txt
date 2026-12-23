@@ -77,7 +77,6 @@ derniers/graphiques/RHM.DE.png
 derniers/graphiques/RR.png
 derniers/graphiques/RTX.png
 derniers/graphiques/SAOC.png
-derniers/graphiques/SEDG.png
 derniers/graphiques/SKHY.png
 derniers/graphiques/SMR.png
 derniers/graphiques/SMSN.L.png
