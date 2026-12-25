@@ -1,4 +1,4 @@
-=== Relevé eToro DEMO — 2026-12-25 02:18:45 ===
+=== Relevé eToro DEMO — 2026-12-25 07:42:44 ===
 
 --- SEUILS DE REENTREE / VIGILANCE ---
 VRT : 185.55 USD — zone de vigilance 240.00-255.00 USD (SOUS la zone (encore 54.45 USD plus bas que le plancher))
@@ -10,13 +10,13 @@ FN : 348.37 USD — zone de vigilance 400.00-450.00 USD (SOUS la zone (encore 51
 ANET : 234.54 USD — zone de vigilance 160.00-175.00 USD (au-dessus de la zone (encore 59.54 USD avant le plafond))
 
 --- HISTORIQUE (pour graphiques) ---
-VRT : 90 bougies (2026-08-20 -> 2026-12-24), clôture 185.55 (-29.77 % sur la période) — graphique : VRT_2026-12-25_0217.png
-LITE : 90 bougies (2026-08-20 -> 2026-12-24), clôture 631.47 (-27.90 % sur la période) — graphique : LITE_2026-12-25_0217.png
-CRDO : 90 bougies (2026-08-20 -> 2026-12-24), clôture 94.12 (-59.34 % sur la période) — graphique : CRDO_2026-12-25_0217.png
-CCJ : 90 bougies (2026-08-19 -> 2026-12-24), clôture 67.63 (-30.88 % sur la période) — graphique : CCJ_2026-12-25_0217.png
-AAOI : 90 bougies (2026-08-20 -> 2026-12-24), clôture 32.14 (-75.06 % sur la période) — graphique : AAOI_2026-12-25_0217.png
-FN : 90 bougies (2026-08-19 -> 2026-12-24), clôture 348.37 (-23.32 % sur la période) — graphique : FN_2026-12-25_0217.png
-ANET : 90 bougies (2026-08-20 -> 2026-12-24), clôture 234.54 (+27.88 % sur la période) — graphique : ANET_2026-12-25_0217.png
+VRT : 90 bougies (2026-08-20 -> 2026-12-24), clôture 185.55 (-29.77 % sur la période) — graphique : VRT_2026-12-25_0741.png
+LITE : 90 bougies (2026-08-20 -> 2026-12-24), clôture 631.47 (-27.90 % sur la période) — graphique : LITE_2026-12-25_0741.png
+CRDO : 90 bougies (2026-08-20 -> 2026-12-24), clôture 94.12 (-59.34 % sur la période) — graphique : CRDO_2026-12-25_0741.png
+CCJ : 90 bougies (2026-08-19 -> 2026-12-24), clôture 67.63 (-30.88 % sur la période) — graphique : CCJ_2026-12-25_0741.png
+AAOI : 90 bougies (2026-08-20 -> 2026-12-24), clôture 32.14 (-75.06 % sur la période) — graphique : AAOI_2026-12-25_0741.png
+FN : 90 bougies (2026-08-19 -> 2026-12-24), clôture 348.37 (-23.32 % sur la période) — graphique : FN_2026-12-25_0741.png
+ANET : 90 bougies (2026-08-20 -> 2026-12-24), clôture 234.54 (+27.88 % sur la période) — graphique : ANET_2026-12-25_0741.png
 
 --- FAVORIS ETORO (WATCHLIST) ---
 Air Liquide SA (AI.PA) — rang -18
@@ -90,7 +90,7 @@ Aucun ordre en attente.
 [Credo Technology Group Holding Ltd] ACHAT->VENTE — ouvert 2026-09-14T11:12:56.6Z @ 153.43 -> cloture 2026-10-05T00:05:04.327Z @ 220.88 (+43.96%) — 22.808732 unites, investi 3499.54, net P&L 1538.45, positionId 3599023509
 
 --- POSITIONS DETENUES (portefeuille DEMO complet) ---
-[Gold (Non Expiry)] {"instrumentId": 18, "assetCurrency": "USD", "totalMarginAccountCurrency": 9699.68, "totalFees": 0, "totalFeesAcctCcy": 0, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 9699.68, "pnlAssetCurrency": -1679.64, "accountCurrencyRoePercent": -17.31, "netContracts": 2.208409, "netUnits": 2.208409, "netCurrentExposureAssetCurrency": 8020.06, "netCurrentExposureAccountCurrency": 8020.06, "netInitialExposureAccountCurrency": 9699.71, "accountCurrencyReturn": -1679.64, "liquidationValueAccountCurrency": 8020.04, "liquidationValueAssetCurrency": 8020.04, "avgLeverage": 1, "avgOpenRate": 4392.1695469997, "netAvgOpenRate": 4392.1695469997, "avgConversionRate": 1}
+[Gold (Non Expiry)] {"instrumentId": 18, "assetCurrency": "USD", "totalMarginAccountCurrency": 9699.68, "totalFees": 0, "totalFeesAcctCcy": 0, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 9699.68, "pnlAssetCurrency": -1676.99, "accountCurrencyRoePercent": -17.28, "netContracts": 2.208409, "netUnits": 2.208409, "netCurrentExposureAssetCurrency": 8022.71, "netCurrentExposureAccountCurrency": 8022.71, "netInitialExposureAccountCurrency": 9699.71, "accountCurrencyReturn": -1676.99, "liquidationValueAccountCurrency": 8022.69, "liquidationValueAssetCurrency": 8022.69, "avgLeverage": 1, "avgOpenRate": 4392.1695469997, "netAvgOpenRate": 4392.1695469997, "avgConversionRate": 1}
 [Apple] {"instrumentId": 1001, "assetCurrency": "USD", "totalMarginAccountCurrency": 8363.39, "totalFees": 3, "totalFeesAcctCcy": 3, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 8363.39, "pnlAssetCurrency": 2171.41, "accountCurrencyRoePercent": 25.97, "netContracts": 30.470305, "netUnits": 30.470305, "netCurrentExposureAssetCurrency": 10534.81, "netCurrentExposureAccountCurrency": 10534.81, "netInitialExposureAccountCurrency": 8363.4, "accountCurrencyReturn": 2171.41, "liquidationValueAccountCurrency": 10534.8, "liquidationValueAssetCurrency": 10534.8, "avgLeverage": 1, "avgOpenRate": 274.4769272182, "netAvgOpenRate": 274.4769272182, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
 [Alphabet] {"instrumentId": 1002, "assetCurrency": "USD", "totalMarginAccountCurrency": 9497.25, "totalFees": 3, "totalFeesAcctCcy": 3, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 9497.25, "pnlAssetCurrency": -467.5, "accountCurrencyRoePercent": -4.92, "netContracts": 31.237247, "netUnits": 31.237247, "netCurrentExposureAssetCurrency": 9029.76, "netCurrentExposureAccountCurrency": 9029.76, "netInitialExposureAccountCurrency": 9497.26, "accountCurrencyReturn": -467.5, "liquidationValueAccountCurrency": 9029.75, "liquidationValueAssetCurrency": 9029.75, "avgLeverage": 1, "avgOpenRate": 304.0363241242, "netAvgOpenRate": 304.0363241242, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
 [Microsoft] {"instrumentId": 1004, "assetCurrency": "USD", "totalMarginAccountCurrency": 8470.04, "totalFees": 3, "totalFeesAcctCcy": 3, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 8470.04, "pnlAssetCurrency": 1271.24, "accountCurrencyRoePercent": 15.01, "netContracts": 20.870428, "netUnits": 20.870428, "netCurrentExposureAssetCurrency": 9741.28, "netCurrentExposureAccountCurrency": 9741.28, "netInitialExposureAccountCurrency": 8470.04, "accountCurrencyReturn": 1271.24, "liquidationValueAccountCurrency": 9741.28, "liquidationValueAssetCurrency": 9741.28, "avgLeverage": 1, "avgOpenRate": 405.8390727694, "netAvgOpenRate": 405.8390727694, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
@@ -118,8 +118,8 @@ Aucun ordre en attente.
   "accountAvailableMargin": 39199.86,
   "cryptoAvailableMargin": 39199.86,
   "accountFrozenCash": 0.0,
-  "accountCurrentPnl": -2215.64,
-  "accountTotalValue": 188339.09,
+  "accountCurrentPnl": -2212.99,
+  "accountTotalValue": 188341.74,
   "accountTotalUsedMargin": 151354.87,
   "accountBalance": 39199.86
 }
