@@ -1,22 +1,22 @@
-=== Relevé eToro DEMO — 2026-12-29 16:44:38 ===
+=== Relevé eToro DEMO — 2026-12-29 21:58:00 ===
 
 --- SEUILS DE REENTREE / VIGILANCE ---
-VRT : 184.85 USD — zone de vigilance 240.00-255.00 USD (SOUS la zone (encore 55.15 USD plus bas que le plancher))
-LITE : 627.00 USD — seuil 660.00 USD (-5.00 %, SOUS le seuil)
-CRDO : 90.20 USD — seuil 160.00 USD (-43.62 %, SOUS le seuil)
-CCJ : 66.87 USD — zone de vigilance 85.00-95.00 USD (SOUS la zone (encore 18.13 USD plus bas que le plancher))
-AAOI : 31.48 USD — zone de vigilance 80.00-100.00 USD (SOUS la zone (encore 48.52 USD plus bas que le plancher))
-FN : 343.16 USD — zone de vigilance 400.00-450.00 USD (SOUS la zone (encore 56.84 USD plus bas que le plancher))
-ANET : 235.38 USD — zone de vigilance 160.00-175.00 USD (au-dessus de la zone (encore 60.38 USD avant le plafond))
+VRT : 183.36 USD — zone de vigilance 240.00-255.00 USD (SOUS la zone (encore 56.64 USD plus bas que le plancher))
+LITE : 624.53 USD — seuil 660.00 USD (-5.37 %, SOUS le seuil)
+CRDO : 89.33 USD — seuil 160.00 USD (-44.17 %, SOUS le seuil)
+CCJ : 66.30 USD — zone de vigilance 85.00-95.00 USD (SOUS la zone (encore 18.70 USD plus bas que le plancher))
+AAOI : 30.81 USD — zone de vigilance 80.00-100.00 USD (SOUS la zone (encore 49.19 USD plus bas que le plancher))
+FN : 339.55 USD — zone de vigilance 400.00-450.00 USD (SOUS la zone (encore 60.45 USD plus bas que le plancher))
+ANET : 232.55 USD — zone de vigilance 160.00-175.00 USD (au-dessus de la zone (encore 57.55 USD avant le plafond))
 
 --- HISTORIQUE (pour graphiques) ---
-VRT : 90 bougies (2026-08-24 -> 2026-12-29), clôture 184.92 (-27.34 % sur la période) — graphique : VRT_2026-12-29_1644.png
-LITE : 90 bougies (2026-08-24 -> 2026-12-29), clôture 627.77 (-24.27 % sur la période) — graphique : LITE_2026-12-29_1644.png
-CRDO : 90 bougies (2026-08-24 -> 2026-12-29), clôture 90.22 (-59.27 % sur la période) — graphique : CRDO_2026-12-29_1644.png
-CCJ : 90 bougies (2026-08-21 -> 2026-12-29), clôture 66.90 (-34.72 % sur la période) — graphique : CCJ_2026-12-29_1644.png
-AAOI : 90 bougies (2026-08-24 -> 2026-12-29), clôture 31.53 (-70.83 % sur la période) — graphique : AAOI_2026-12-29_1644.png
-FN : 90 bougies (2026-08-21 -> 2026-12-29), clôture 343.16 (-21.30 % sur la période) — graphique : FN_2026-12-29_1644.png
-ANET : 90 bougies (2026-08-24 -> 2026-12-29), clôture 235.34 (+25.17 % sur la période) — graphique : ANET_2026-12-29_1644.png
+VRT : 90 bougies (2026-08-24 -> 2026-12-29), clôture 183.44 (-27.92 % sur la période) — graphique : VRT_2026-12-29_2156.png
+LITE : 90 bougies (2026-08-24 -> 2026-12-29), clôture 624.94 (-24.62 % sur la période) — graphique : LITE_2026-12-29_2156.png
+CRDO : 90 bougies (2026-08-24 -> 2026-12-29), clôture 89.43 (-59.63 % sur la période) — graphique : CRDO_2026-12-29_2156.png
+CCJ : 90 bougies (2026-08-21 -> 2026-12-29), clôture 66.26 (-35.34 % sur la période) — graphique : CCJ_2026-12-29_2156.png
+AAOI : 90 bougies (2026-08-24 -> 2026-12-29), clôture 30.79 (-71.51 % sur la période) — graphique : AAOI_2026-12-29_2156.png
+FN : 90 bougies (2026-08-21 -> 2026-12-29), clôture 339.72 (-22.08 % sur la période) — graphique : FN_2026-12-29_2156.png
+ANET : 90 bougies (2026-08-24 -> 2026-12-29), clôture 232.96 (+23.91 % sur la période) — graphique : ANET_2026-12-29_2156.png
 
 --- FAVORIS ETORO (WATCHLIST) ---
 Air Liquide SA (AI.PA) — rang -18
@@ -90,33 +90,190 @@ Aucun ordre en attente.
 [Credo Technology Group Holding Ltd] ACHAT->VENTE — ouvert 2026-09-14T11:12:56.6Z @ 153.43 -> cloture 2026-10-05T00:05:04.327Z @ 220.88 (+43.96%) — 22.808732 unites, investi 3499.54, net P&L 1538.45, positionId 3599023509
 
 --- POSITIONS DETENUES (portefeuille DEMO complet) ---
+[Gold (Non Expiry)] {"instrumentId": 18, "assetCurrency": "USD", "totalMarginAccountCurrency": 9699.68, "totalFees": 0, "totalFeesAcctCcy": 0, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 9699.68, "pnlAssetCurrency": -1877.45, "accountCurrencyRoePercent": -19.35, "netContracts": 2.208409, "netUnits": 2.208409, "netCurrentExposureAssetCurrency": 7822.26, "netCurrentExposureAccountCurrency": 7822.26, "netInitialExposureAccountCurrency": 9699.71, "accountCurrencyReturn": -1877.45, "liquidationValueAccountCurrency": 7822.23, "liquidationValueAssetCurrency": 7822.23, "avgLeverage": 1, "avgOpenRate": 4392.1695469997, "netAvgOpenRate": 4392.1695469997, "avgConversionRate": 1}
+[Apple] {"instrumentId": 1001, "assetCurrency": "USD", "totalMarginAccountCurrency": 8363.39, "totalFees": 3, "totalFeesAcctCcy": 3, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 8363.39, "pnlAssetCurrency": 2103.46, "accountCurrencyRoePercent": 25.16, "netContracts": 30.470305, "netUnits": 30.470305, "netCurrentExposureAssetCurrency": 10466.86, "netCurrentExposureAccountCurrency": 10466.86, "netInitialExposureAccountCurrency": 8363.4, "accountCurrencyReturn": 2103.46, "liquidationValueAccountCurrency": 10466.85, "liquidationValueAssetCurrency": 10466.85, "avgLeverage": 1, "avgOpenRate": 274.4769272182, "netAvgOpenRate": 274.4769272182, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[Alphabet] {"instrumentId": 1002, "assetCurrency": "USD", "totalMarginAccountCurrency": 9497.25, "totalFees": 3, "totalFeesAcctCcy": 3, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 9497.25, "pnlAssetCurrency": -690.85, "accountCurrencyRoePercent": -7.27, "netContracts": 31.237247, "netUnits": 31.237247, "netCurrentExposureAssetCurrency": 8806.41, "netCurrentExposureAccountCurrency": 8806.41, "netInitialExposureAccountCurrency": 9497.26, "accountCurrencyReturn": -690.85, "liquidationValueAccountCurrency": 8806.4, "liquidationValueAssetCurrency": 8806.4, "avgLeverage": 1, "avgOpenRate": 304.0363241242, "netAvgOpenRate": 304.0363241242, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[Microsoft] {"instrumentId": 1004, "assetCurrency": "USD", "totalMarginAccountCurrency": 8470.04, "totalFees": 3, "totalFeesAcctCcy": 3, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 8470.04, "pnlAssetCurrency": 1162.72, "accountCurrencyRoePercent": 13.73, "netContracts": 20.870428, "netUnits": 20.870428, "netCurrentExposureAssetCurrency": 9632.75, "netCurrentExposureAccountCurrency": 9632.75, "netInitialExposureAccountCurrency": 8470.04, "accountCurrencyReturn": 1162.72, "liquidationValueAccountCurrency": 9632.76, "liquidationValueAssetCurrency": 9632.76, "avgLeverage": 1, "avgOpenRate": 405.8390727694, "netAvgOpenRate": 405.8390727694, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[Raytheon-Technologies] {"instrumentId": 1033, "assetCurrency": "USD", "totalMarginAccountCurrency": 6293.76, "totalFees": 2, "totalFeesAcctCcy": 2, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 6293.76, "pnlAssetCurrency": 242.75, "accountCurrencyRoePercent": 3.86, "netContracts": 31.227323, "netUnits": 31.227323, "netCurrentExposureAssetCurrency": 6536.51, "netCurrentExposureAccountCurrency": 6536.51, "netInitialExposureAccountCurrency": 6293.76, "accountCurrencyReturn": 242.75, "liquidationValueAccountCurrency": 6536.51, "liquidationValueAssetCurrency": 6536.51, "avgLeverage": 1, "avgOpenRate": 201.5463940025, "netAvgOpenRate": 201.5463940025, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[Valero Energy Corp] {"instrumentId": 1497, "assetCurrency": "USD", "totalMarginAccountCurrency": 6165.37, "totalFees": 2, "totalFeesAcctCcy": 2, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 6165.37, "pnlAssetCurrency": 289.64, "accountCurrencyRoePercent": 4.7, "netContracts": 17.062268, "netUnits": 17.062268, "netCurrentExposureAssetCurrency": 6455, "netCurrentExposureAccountCurrency": 6455, "netInitialExposureAccountCurrency": 6165.37, "accountCurrencyReturn": 289.64, "liquidationValueAccountCurrency": 6455.01, "liquidationValueAssetCurrency": 6455.01, "avgLeverage": 1, "avgOpenRate": 361.3447944435, "netAvgOpenRate": 361.3447944435, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[Northrop Grumman Corp] {"instrumentId": 1545, "assetCurrency": "USD", "totalMarginAccountCurrency": 6298.78, "totalFees": 2, "totalFeesAcctCcy": 2, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 6298.78, "pnlAssetCurrency": 554.63, "accountCurrencyRoePercent": 8.81, "netContracts": 11.734492, "netUnits": 11.734492, "netCurrentExposureAssetCurrency": 6853.42, "netCurrentExposureAccountCurrency": 6853.42, "netInitialExposureAccountCurrency": 6298.79, "accountCurrencyReturn": 554.63, "liquidationValueAccountCurrency": 6853.41, "liquidationValueAssetCurrency": 6853.41, "avgLeverage": 1, "avgOpenRate": 536.7754320085, "netAvgOpenRate": 536.7754320085, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[Samsung Electronics Co Ltd - GDR] {"instrumentId": 2175, "assetCurrency": "USD", "totalMarginAccountCurrency": 8996.13, "totalFees": 3, "totalFeesAcctCcy": 3, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 8996.13, "pnlAssetCurrency": -1338.59, "accountCurrencyRoePercent": -14.87, "netContracts": 2.265541, "netUnits": 2.265541, "netCurrentExposureAssetCurrency": 7657.53, "netCurrentExposureAccountCurrency": 7657.53, "netInitialExposureAccountCurrency": 8996.13, "accountCurrencyReturn": -1338.59, "liquidationValueAccountCurrency": 7657.54, "liquidationValueAssetCurrency": 7657.54, "avgLeverage": 1, "avgOpenRate": 3970.8498325389, "netAvgOpenRate": 3970.8498325389, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[Xtrackers Artificial Intelligence &Big Data UCITS ETF 1C (EUR)] {"instrumentId": 3302, "assetCurrency": "EUR", "totalMarginAccountCurrency": 7490.08, "totalFees": 2.62, "totalFeesAcctCcy": 3, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 6538.2, "pnlAssetCurrency": 730.9, "accountCurrencyRoePercent": 3.4, "netContracts": 34.215532, "netUnits": 34.215532, "netCurrentExposureAssetCurrency": 7269.09, "netCurrentExposureAccountCurrency": 7744.06, "netInitialExposureAccountCurrency": 7490.09, "accountCurrencyReturn": 253.97, "liquidationValueAccountCurrency": 7744.05, "liquidationValueAssetCurrency": 7269.09, "avgLeverage": 1, "avgOpenRate": 191.0884902447, "netAvgOpenRate": 191.0884902447, "avgConversionRate": 1.1455889857, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[Cheniere Energy Inc] {"instrumentId": 4102, "assetCurrency": "USD", "totalMarginAccountCurrency": 7999.25, "totalFees": 2, "totalFeesAcctCcy": 2, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 7999.25, "pnlAssetCurrency": 1026.72, "accountCurrencyRoePercent": 12.84, "netContracts": 28.355885, "netUnits": 28.355885, "netCurrentExposureAssetCurrency": 9025.97, "netCurrentExposureAccountCurrency": 9025.97, "netInitialExposureAccountCurrency": 7999.26, "accountCurrencyReturn": 1026.72, "liquidationValueAccountCurrency": 9025.97, "liquidationValueAssetCurrency": 9025.97, "avgLeverage": 1, "avgOpenRate": 282.1019911711, "netAvgOpenRate": 282.1019911711, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[Marvell Technology Group Ltd] {"instrumentId": 4358, "assetCurrency": "USD", "totalMarginAccountCurrency": 10479.22, "totalFees": 3, "totalFeesAcctCcy": 3, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 10479.22, "pnlAssetCurrency": -1073.72, "accountCurrencyRoePercent": -10.24, "netContracts": 59.172631, "netUnits": 59.172631, "netCurrentExposureAssetCurrency": 9405.49, "netCurrentExposureAccountCurrency": 9405.49, "netInitialExposureAccountCurrency": 10479.22, "accountCurrencyReturn": -1073.72, "liquidationValueAccountCurrency": 9405.5, "liquidationValueAssetCurrency": 9405.5, "avgLeverage": 1, "avgOpenRate": 177.0956630438, "netAvgOpenRate": 177.0956630438, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[Lumentum Holdings Inc] {"instrumentId": 4434, "assetCurrency": "USD", "totalMarginAccountCurrency": 5999.07, "totalFees": 2, "totalFeesAcctCcy": 2, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 5999.07, "pnlAssetCurrency": -406.04, "accountCurrencyRoePercent": -6.76, "netContracts": 8.955865, "netUnits": 8.955865, "netCurrentExposureAssetCurrency": 5593.03, "netCurrentExposureAccountCurrency": 5593.03, "netInitialExposureAccountCurrency": 5999.08, "accountCurrencyReturn": -406.04, "liquidationValueAccountCurrency": 5593.03, "liquidationValueAssetCurrency": 5593.03, "avgLeverage": 1, "avgOpenRate": 669.8484492944, "netAvgOpenRate": 669.8484492944, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[Taiwan Semiconductor Manufacturing Co Ltd - ADR] {"instrumentId": 4481, "assetCurrency": "USD", "totalMarginAccountCurrency": 4999.69, "totalFees": 2, "totalFeesAcctCcy": 2, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 4999.69, "pnlAssetCurrency": -847.16, "accountCurrencyRoePercent": -16.94, "netContracts": 12.116046, "netUnits": 12.116046, "netCurrentExposureAssetCurrency": 4152.54, "netCurrentExposureAccountCurrency": 4152.54, "netInitialExposureAccountCurrency": 4999.7, "accountCurrencyReturn": -847.16, "liquidationValueAccountCurrency": 4152.53, "liquidationValueAssetCurrency": 4152.53, "avgLeverage": 1, "avgOpenRate": 412.6506262258, "netAvgOpenRate": 412.6506262258, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[Cameco Corp] {"instrumentId": 6634, "assetCurrency": "USD", "totalMarginAccountCurrency": 5998.29, "totalFees": 2, "totalFeesAcctCcy": 2, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 5998.29, "pnlAssetCurrency": -1464.45, "accountCurrencyRoePercent": -24.41, "netContracts": 68.352698, "netUnits": 68.352698, "netCurrentExposureAssetCurrency": 4533.84, "netCurrentExposureAccountCurrency": 4533.84, "netInitialExposureAccountCurrency": 5998.3, "accountCurrencyReturn": -1464.45, "liquidationValueAccountCurrency": 4533.84, "liquidationValueAssetCurrency": 4533.84, "avgLeverage": 1, "avgOpenRate": 87.755, "netAvgOpenRate": 87.755, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[DHT Holdings Inc] {"instrumentId": 6669, "assetCurrency": "USD", "totalMarginAccountCurrency": 3855.47, "totalFees": 2, "totalFeesAcctCcy": 2, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 3855.47, "pnlAssetCurrency": 887.26, "accountCurrencyRoePercent": 23.02, "netContracts": 186.20838, "netUnits": 186.20838, "netCurrentExposureAssetCurrency": 4742.73, "netCurrentExposureAccountCurrency": 4742.73, "netInitialExposureAccountCurrency": 3855.48, "accountCurrencyReturn": 887.26, "liquidationValueAccountCurrency": 4742.73, "liquidationValueAssetCurrency": 4742.73, "avgLeverage": 1, "avgOpenRate": 20.7051445054, "netAvgOpenRate": 20.7051445054, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[Equinor ASA-ADR] {"instrumentId": 6688, "assetCurrency": "USD", "totalMarginAccountCurrency": 8295.21, "totalFees": 3, "totalFeesAcctCcy": 3, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 8295.21, "pnlAssetCurrency": -525.9, "accountCurrencyRoePercent": -6.33, "netContracts": 195.454165, "netUnits": 195.454165, "netCurrentExposureAssetCurrency": 7769.31, "netCurrentExposureAccountCurrency": 7769.31, "netInitialExposureAccountCurrency": 8295.21, "accountCurrencyReturn": -525.9, "liquidationValueAccountCurrency": 7769.31, "liquidationValueAssetCurrency": 7769.31, "avgLeverage": 1, "avgOpenRate": 42.4406707214, "netAvgOpenRate": 42.4406707214, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[Nordic American Tankers Ltd] {"instrumentId": 6791, "assetCurrency": "USD", "totalMarginAccountCurrency": 5966.35, "totalFees": 2, "totalFeesAcctCcy": 2, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 5966.35, "pnlAssetCurrency": 932.38, "accountCurrencyRoePercent": 15.63, "netContracts": 841.307845, "netUnits": 841.307845, "netCurrentExposureAssetCurrency": 6898.73, "netCurrentExposureAccountCurrency": 6898.73, "netInitialExposureAccountCurrency": 5966.35, "accountCurrencyReturn": 932.38, "liquidationValueAccountCurrency": 6898.73, "liquidationValueAssetCurrency": 6898.73, "avgLeverage": 1, "avgOpenRate": 7.0917532913, "netAvgOpenRate": 7.0917532913, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[Scorpio Tankers Inc] {"instrumentId": 6862, "assetCurrency": "USD", "totalMarginAccountCurrency": 5498.09, "totalFees": 2, "totalFeesAcctCcy": 2, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 5498.09, "pnlAssetCurrency": 120.03, "accountCurrencyRoePercent": 2.19, "netContracts": 66.29047, "netUnits": 66.29047, "netCurrentExposureAssetCurrency": 5618.12, "netCurrentExposureAccountCurrency": 5618.12, "netInitialExposureAccountCurrency": 5498.1, "accountCurrencyReturn": 120.03, "liquidationValueAccountCurrency": 5618.12, "liquidationValueAssetCurrency": 5618.12, "avgLeverage": 1, "avgOpenRate": 82.9394362013, "netAvgOpenRate": 82.9394362013, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[TotalEnergies SE] {"instrumentId": 8684, "assetCurrency": "USD", "totalMarginAccountCurrency": 6997.73, "totalFees": 3, "totalFeesAcctCcy": 3, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 6997.73, "pnlAssetCurrency": -218.03, "accountCurrencyRoePercent": -3.11, "netContracts": 78.623404, "netUnits": 78.623404, "netCurrentExposureAssetCurrency": 6779.7, "netCurrentExposureAccountCurrency": 6779.7, "netInitialExposureAccountCurrency": 6997.73, "accountCurrencyReturn": -218.03, "liquidationValueAccountCurrency": 6779.7, "liquidationValueAssetCurrency": 6779.7, "avgLeverage": 1, "avgOpenRate": 89.0031318619, "netAvgOpenRate": 89.0031318619, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[Fabrinet] {"instrumentId": 9459, "assetCurrency": "USD", "totalMarginAccountCurrency": 6499.64, "totalFees": 2, "totalFeesAcctCcy": 2, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 6499.64, "pnlAssetCurrency": -485.4, "accountCurrencyRoePercent": -7.46, "netContracts": 17.718129, "netUnits": 17.718129, "netCurrentExposureAssetCurrency": 6014.25, "netCurrentExposureAccountCurrency": 6014.25, "netInitialExposureAccountCurrency": 6499.65, "accountCurrencyReturn": -485.4, "liquidationValueAccountCurrency": 6014.24, "liquidationValueAssetCurrency": 6014.24, "avgLeverage": 1, "avgOpenRate": 366.8358592468, "netAvgOpenRate": 366.8358592468, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
+[SK hynix Inc ADR] {"instrumentId": 15239, "assetCurrency": "USD", "totalMarginAccountCurrency": 7492.38, "totalFees": 3, "totalFeesAcctCcy": 3, "totalTaxes": 0, "totalTaxesAcctCcy": 0.0, "netOvernightFeesAndDividendsAcctCcy": 0, "totalMarginAssetCurrency": 7492.38, "pnlAssetCurrency": -738.91, "accountCurrencyRoePercent": -9.86, "netContracts": 57.721843, "netUnits": 57.721843, "netCurrentExposureAssetCurrency": 6753.46, "netCurrentExposureAccountCurrency": 6753.46, "netInitialExposureAccountCurrency": 7492.38, "accountCurrencyReturn": -738.91, "liquidationValueAccountCurrency": 6753.47, "liquidationValueAssetCurrency": 6753.47, "avgLeverage": 1, "avgOpenRate": 129.8013835858, "netAvgOpenRate": 129.8013835858, "avgConversionRate": 1, "loanAmount": 0, "repayableLoanAmount": 0, "loanCcy": "USD"}
 
 --- TOTAUX DU COMPTE DEMO ---
-{}
+{
+  "accountAvailableCash": 39199.86,
+  "accountAvailableMargin": 39199.86,
+  "cryptoAvailableMargin": 39199.86,
+  "accountFrozenCash": 0.0,
+  "accountCurrentPnl": -2092.94,
+  "accountTotalValue": 188461.79,
+  "accountTotalUsedMargin": 151354.87,
+  "accountBalance": 39199.86
+}
 
 --- COHERENCE DES DONNEES (positions agregees vs positions brutes) ---
-ATTENTION — écart(s) détecté(s) entre aggregate-portfolio (utilisé pour la section POSITIONS DETENUES) et les positions brutes de l'API. À vérifier manuellement (délai de synchronisation eToro possible, ou compte différent) avant de te fier au montant agrégé :
-  - Gold (Non Expiry) (instrumentId 18) : 3 position(s) brute(s) = 2.208409 unites, mais aggregate-portfolio = 0.000000 unites — ECART +2.208409
-  - Apple (instrumentId 1001) : 3 position(s) brute(s) = 30.470305 unites, mais aggregate-portfolio = 0.000000 unites — ECART +30.470305
-  - Alphabet (instrumentId 1002) : 3 position(s) brute(s) = 31.237247 unites, mais aggregate-portfolio = 0.000000 unites — ECART +31.237247
-  - Microsoft (instrumentId 1004) : 3 position(s) brute(s) = 20.870428 unites, mais aggregate-portfolio = 0.000000 unites — ECART +20.870428
-  - Raytheon-Technologies (instrumentId 1033) : 2 position(s) brute(s) = 31.227323 unites, mais aggregate-portfolio = 0.000000 unites — ECART +31.227323
-  - Valero Energy Corp (instrumentId 1497) : 2 position(s) brute(s) = 17.062268 unites, mais aggregate-portfolio = 0.000000 unites — ECART +17.062268
-  - Northrop Grumman Corp (instrumentId 1545) : 2 position(s) brute(s) = 11.734492 unites, mais aggregate-portfolio = 0.000000 unites — ECART +11.734492
-  - Samsung Electronics Co Ltd - GDR (instrumentId 2175) : 3 position(s) brute(s) = 2.265541 unites, mais aggregate-portfolio = 0.000000 unites — ECART +2.265541
-  - Xtrackers Artificial Intelligence &Big Data UCITS ETF 1C (EUR) (instrumentId 3302) : 3 position(s) brute(s) = 34.215532 unites, mais aggregate-portfolio = 0.000000 unites — ECART +34.215532
-  - Cheniere Energy Inc (instrumentId 4102) : 2 position(s) brute(s) = 28.355885 unites, mais aggregate-portfolio = 0.000000 unites — ECART +28.355885
-  - Marvell Technology Group Ltd (instrumentId 4358) : 3 position(s) brute(s) = 59.172631 unites, mais aggregate-portfolio = 0.000000 unites — ECART +59.172631
-  - Lumentum Holdings Inc (instrumentId 4434) : 2 position(s) brute(s) = 8.955865 unites, mais aggregate-portfolio = 0.000000 unites — ECART +8.955865
-  - Taiwan Semiconductor Manufacturing Co Ltd - ADR (instrumentId 4481) : 2 position(s) brute(s) = 12.116046 unites, mais aggregate-portfolio = 0.000000 unites — ECART +12.116046
-  - Cameco Corp (instrumentId 6634) : 2 position(s) brute(s) = 68.352698 unites, mais aggregate-portfolio = 0.000000 unites — ECART +68.352698
-  - DHT Holdings Inc (instrumentId 6669) : 2 position(s) brute(s) = 186.208380 unites, mais aggregate-portfolio = 0.000000 unites — ECART +186.208380
-  - Equinor ASA-ADR (instrumentId 6688) : 3 position(s) brute(s) = 195.454165 unites, mais aggregate-portfolio = 0.000000 unites — ECART +195.454165
-  - Nordic American Tankers Ltd (instrumentId 6791) : 2 position(s) brute(s) = 841.307845 unites, mais aggregate-portfolio = 0.000000 unites — ECART +841.307845
-  - Scorpio Tankers Inc (instrumentId 6862) : 2 position(s) brute(s) = 66.290470 unites, mais aggregate-portfolio = 0.000000 unites — ECART +66.290470
-  - TotalEnergies SE (instrumentId 8684) : 3 position(s) brute(s) = 78.623404 unites, mais aggregate-portfolio = 0.000000 unites — ECART +78.623404
-  - Fabrinet (instrumentId 9459) : 2 position(s) brute(s) = 17.718129 unites, mais aggregate-portfolio = 0.000000 unites — ECART +17.718129
-  - SK hynix Inc ADR (instrumentId 15239) : 3 position(s) brute(s) = 57.721843 unites, mais aggregate-portfolio = 0.000000 unites — ECART +57.721843
+Aucun écart détecté — positions agrégées et brutes concordent.
+
+--- PALIERS DE SORTIE (lecture seule ; règles v7.3 du 07/10 — ventes programmées lues dans eToro) ---
+Seuil défensif : 10 ans US > 4,8 % = ALERTE SEULEMENT (décision du 07/10), sans action automatique.
+SYM | PRU | cours | gain% | poids% | régime | prochain palier @ prix | distance% | STATUT | lots (plus ancien) | ordres posés
+AAPL | 274.48 | 343.51 | 25.2 | 5.55 | VENTE PROGRAMMÉE (2/3 lot(s)) | — @ 372.66 | 8.5 | - | 3 (2026-01-22) | TP 372.66 (lot 22/01) ; TP 392.85 (lot 13/02)
+XAIX | 191.09 | 212.45 | 11.2 | 4.11 | VENTE PROGRAMMÉE (2/3 lot(s)) | — @ 251.16 | 18.2 | - | 3 (2026-05-04) | TP 272.49 (lot 04/05) ; TP 251.16 (lot 21/05)
+DHT | 20.71 | 25.47 | 23.0 | 2.52 | VENTE PROGRAMMÉE (1/2 lot(s)) | — @ 32.12 | 26.1 | - | 2 (2026-09-11) | TP 32.12 (lot 11/09)
+LNG | 282.10 | 318.31 | 12.8 | 4.79 | VENTE PROGRAMMÉE (1/2 lot(s)) | — @ 414.42 | 30.2 | - | 2 (2026-09-14) | TP 414.42 (lot 14/09)
+NOC | 536.78 | 584.04 | 8.8 | 3.64 | VENTE PROGRAMMÉE (1/2 lot(s)) | — @ 785.47 | 34.5 | - | 2 (2026-09-08) | TP 785.47 (lot 08/09)
+MSFT | 405.84 | 461.55 | 13.7 | 5.11 | VENTE PROGRAMMÉE (2/3 lot(s)) | — @ 625.50 | 35.5 | - | 3 (2026-05-15) | TP 633.32 (lot 15/05) ; TP 625.50 (lot 20/05)
+EQNR | 42.44 | 39.75 | -6.3 | 4.12 | P1 à prendre | +30% @ 55.17 | 38.8 | - | 3 (2026-09-08) | aucun
+LITE | 669.85 | 624.51 | -6.8 | 2.97 | P1 à prendre | +30% @ 870.80 | 39.4 | - | 2 (2026-12-21) | aucun
+RTX | 201.55 | 209.32 | 3.9 | 3.47 | VENTE PROGRAMMÉE (1/2 lot(s)) | — @ 303.90 | 45.2 | - | 2 (2026-09-08) | TP 303.90 (lot 08/09)
+NAT | 7.09 | 8.20 | 15.6 | 3.66 | VENTE PROGRAMMÉE (1/2 lot(s)) | — @ 11.93 | 45.5 | - | 2 (2026-09-16) | TP 11.93 (lot 16/09)
+VLO | 361.34 | 378.32 | 4.7 | 3.43 | VENTE PROGRAMMÉE (1/2 lot(s)) | — @ 566.91 | 49.8 | - | 2 (2026-09-08) | TP 566.91 (lot 08/09)
+STNG | 82.94 | 84.75 | 2.2 | 2.98 | VENTE PROGRAMMÉE (1/2 lot(s)) | — @ 129.27 | 52.5 | - | 2 (2026-09-14) | TP 129.27 (lot 14/09)
+TTE | 89.00 | 86.23 | -3.1 | 3.60 | VENTE PROGRAMMÉE (1/3 lot(s)) | — @ 134.78 | 56.3 | - | 3 (2026-09-08) | TP 134.78 (lot 08/09)
+GOOG | 304.04 | 281.92 | -7.3 | 4.67 | VENTE PROGRAMMÉE (1/3 lot(s)) | — @ 449.40 | 59.4 | - | 3 (2026-03-23) | TP 449.40 (lot 23/03)
+MRVL | 177.10 | 158.95 | -10.2 | 4.99 | P1 fait (confirmé) | +50% @ 265.64 | 67.1 | - | 3 (2026-11-02) | aucun
+TSM | 412.65 | 342.73 | -16.9 | 2.20 | VENTE PROGRAMMÉE (1/2 lot(s)) | — @ 646.41 | 88.6 | - | 2 (2026-06-08) | TP 646.41 (lot 08/06)
+CCJ | 87.75 | 66.33 | -24.4 | 2.41 | < 5 000 $ : P1 sauté, ligne entière | +50% @ 131.63 | 98.5 | - | 2 (2026-10-05) | aucun
+GOLD | 4392.17 | 3542.03 | -19.4 | 4.15 | HORS PALIERS | — @ — | — | - | 3 (2026-06-07) | aucun
+SMSN.L | 3970.85 | 3380.00 | -14.9 | 4.06 | HORS PALIERS | — @ — | — | - | 3 (2026-07-30) | aucun
+FN | 366.84 | 339.44 | -7.5 | 3.19 | À DÉCIDER (analyse du potentiel) | — @ — | — | - | 2 (2026-09-14) | TP 730.60 (lot 14/09)
+SKHY | 129.80 | 117.00 | -9.9 | 3.58 | À DÉCIDER (analyse du potentiel) | — @ — | — | - | 3 (2026-07-30) | aucun
+
+--- ANALYSE TECHNIQUE (250 séances : lignes détenues + candidats) ---
+Groupes : D = détenu, C = candidat suivi, H = détenu au cours des 12 derniers mois
+SYM | groupe | verdict auto | cours | vs haut% | 20j% | RSI | >MM20 | >MM50 | >MM200 | MM20 | MM50 | MM200 | pente MM20% | creux↑ | vol5/50
+LNG | D | REPRISE | 318.3 | -5.93 | 2.36 | 57.43 | oui | oui | oui | 313.12 | 304.43 | 272.59 | 0.82 | oui | 0.96
+RTX | D | REPRISE | 209.27 | -7.73 | 6.21 | 61.73 | oui | oui | oui | 203.68 | 198.76 | 194.4 | 1.61 | oui | 0.34
+VLO | D | REPRISE | 378.0 | -18.36 | 11.42 | 65.54 | oui | oui | oui | 349.67 | 360.3 | 314.92 | 3.04 | oui | 0.72
+XAIX | D | REPRISE | 212.45 | -6.55 | 10.21 | 61.97 | oui | oui | oui | 202.89 | 201.96 | 197.35 | 2.73 | oui | None
+DHT | D | HAUSSIER EN CONSOLIDATION | 25.48 | -5.21 | 14.83 | 68.76 | oui | oui | oui | 22.3 | 22.44 | 19.89 | 2.76 | non | 0.44
+NAT | D | HAUSSIER EN CONSOLIDATION | 8.2 | -7.45 | 26.15 | 70.08 | oui | oui | oui | 6.95 | 6.97 | 6.49 | 4.65 | non | 1.22
+NOC | D | HAUSSIER EN CONSOLIDATION | 583.95 | -26.37 | 4.65 | 61.05 | oui | oui | oui | 565.89 | 552.4 | 556.83 | 1.21 | non | None
+STNG | D | HAUSSIER EN CONSOLIDATION | 84.75 | -11.15 | 4.9 | 61.91 | oui | oui | oui | 78.49 | 81.06 | 78.97 | 0.59 | non | 0.44
+FN | D | STABILISATION | 339.8 | -54.42 | 4.26 | 49.04 | non | oui | non | 343.81 | 335.47 | 486.1 | 2.91 | oui | 0.46
+AAPL | D | REBOND FRAGILE | 343.4 | -4.81 | -2.9 | 50.59 | oui | non | oui | 342.03 | 345.82 | 314.03 | -0.84 | non | None
+CCJ | D | REBOND FRAGILE | 66.34 | -50.68 | 1.02 | 48.09 | oui | non | non | 65.86 | 69.39 | 93.75 | 1.75 | oui | 0.24
+EQNR | D | REBOND FRAGILE | 39.74 | -19.01 | 0.61 | 54.42 | oui | non | oui | 38.26 | 41.22 | 39.71 | -0.18 | non | 0.5
+GOOG | D | REBOND FRAGILE | 281.89 | -30.29 | -2.83 | 50.16 | oui | non | non | 279.09 | 285.5 | 331.29 | 0.86 | non | None
+LITE | D | REBOND FRAGILE | 624.79 | -45.25 | 13.3 | 50.62 | oui | non | non | 609.84 | 631.04 | 803.28 | 5.68 | oui | None
+MRVL | D | REBOND FRAGILE | 159.01 | -53.18 | 8.91 | 49.04 | oui | non | non | 157.19 | 166.52 | 199.82 | 4.18 | oui | None
+MSFT | D | REBOND FRAGILE | 461.55 | -18.7 | -4.99 | 47.45 | oui | non | oui | 453.74 | 491.75 | 451.17 | -1.56 | non | None
+TTE | D | REBOND FRAGILE | 86.23 | -9.98 | 0.09 | 54.38 | oui | non | non | 84.35 | 87.42 | 87.25 | -0.29 | non | 0.89
+GOLD | D | BAISSIER | 3541.96 | -32.38 | -7.58 | 34.3 | non | non | non | 3653.31 | 3697.31 | 4103.32 | -1.22 | non | None
+SKHY | D | BAISSIER | 116.96 | -41.46 | -8.14 | 42.07 | non | non | — | 128.0 | 131.37 | None | 0.89 | oui | None
+SMSN.L | D | BAISSIER | 3380.0 | -44.09 | 1.5 | 46.24 | non | non | non | 3465.1 | 3672.12 | 4294.1 | 0.63 | oui | 0.67
+TSM | D | BAISSIER | 342.76 | -29.68 | -6.59 | 45.25 | non | non | non | 346.65 | 371.84 | 403.15 | -0.31 | non | None
+0144.HK | C | REPRISE | 19.97 | -0.75 | 15.84 | 79.64 | oui | oui | oui | 18.38 | 17.49 | 15.95 | 3.5 | oui | None
+0175.HK | C | REPRISE | 14.36 | -43.33 | 9.62 | 57.24 | oui | oui | non | 13.4 | 13.65 | 17.61 | 2.44 | oui | 0.79
+0300.HK | C | REPRISE | 105.4 | -0.94 | 5.93 | 66.6 | oui | oui | oui | 101.84 | 100.01 | 93.27 | 0.83 | oui | 0.74
+0763.HK | C | REPRISE | 19.2 | -40.19 | 1.27 | 50.61 | oui | oui | non | 18.95 | 19.13 | 22.93 | 2.03 | oui | 0.6
+1157.HK | C | REPRISE | 5.52 | -48.22 | 4.94 | 61.02 | oui | oui | non | 5.35 | 5.23 | 6.8 | 1.6 | oui | 1.13
+1766.HK | C | REPRISE | 5.91 | -4.21 | 5.91 | 60.98 | oui | oui | oui | 5.75 | 5.54 | 5.24 | 1.29 | oui | None
+3311.HK | C | REPRISE | 9.37 | -4.97 | 13.85 | 80.62 | oui | oui | oui | 8.55 | 8.53 | 8.49 | 2.68 | oui | 1.53
+3808.HK | C | REPRISE | 38.9 | -19.56 | 14.21 | 66.87 | oui | oui | oui | 35.09 | 34.35 | 38.29 | 3.46 | oui | 0.91
+6690.HK | C | REPRISE | 22.44 | -20.31 | 5.06 | 59.33 | oui | oui | oui | 21.96 | 21.26 | 21.16 | 0.69 | oui | 0.46
+ANET | C | REPRISE | 232.86 | -1.84 | 27.25 | 68.35 | oui | oui | oui | 207.94 | 191.11 | 177.0 | 7.93 | oui | None
+IONQ | C | REPRISE | 32.02 | -56.5 | 21.84 | 53.08 | oui | oui | non | 31.2 | 29.64 | 40.43 | 6.09 | oui | 0.88
+LI | C | REPRISE | 12.07 | -39.89 | -2.74 | 55.36 | oui | oui | non | 11.6 | 11.55 | 13.65 | 1.2 | oui | 0.93
+PDD | C | REPRISE | 88.18 | -29.54 | 0.41 | 53.95 | oui | oui | oui | 87.71 | 83.9 | 86.93 | 0.48 | oui | None
+XPEV | C | REPRISE | 9.29 | -57.65 | 4.62 | 52.11 | oui | oui | non | 8.84 | 9.18 | 12.73 | 1.4 | oui | 0.72
+1919.HK | C | HAUSSIER EN CONSOLIDATION | 18.7 | -0.95 | 9.1 | 69.62 | oui | oui | oui | 17.52 | 17.28 | 15.86 | 1.89 | non | 0.7
+2333.HK | C | REBOND FRAGILE | 5.82 | -62.01 | 4.11 | 52.32 | oui | non | non | 5.55 | 5.89 | 8.85 | 1.82 | oui | 0.68
+2338.HK | C | REBOND FRAGILE | 21.54 | -52.56 | -2.8 | 50.71 | oui | non | non | 21.13 | 22.15 | 30.73 | -0.02 | oui | 0.49
+2800.HK | C | REBOND FRAGILE | 22.66 | -16.14 | -1.39 | 48.75 | oui | non | — | 22.51 | 23.16 | None | 0.14 | non | 0.55
+9863.HK | C | REBOND FRAGILE | 28.22 | -51.01 | 3.75 | 49.31 | oui | non | non | 27.36 | 29.7 | 37.99 | 1.0 | oui | 0.47
+FXI | C | REBOND FRAGILE | 31.18 | -24.13 | -1.83 | 46.24 | oui | non | non | 31.11 | 32.21 | 34.4 | -0.17 | non | None
+JKS | C | REBOND FRAGILE | 7.28 | -76.32 | -3.06 | 47.05 | oui | non | non | 7.11 | 8.05 | 15.32 | -0.37 | non | 0.63
+MCHI | C | REBOND FRAGILE | 46.6 | -28.09 | -2.41 | 46.78 | oui | non | non | 46.56 | 48.15 | 53.17 | -0.19 | oui | 0.66
+OKLO | C | REBOND FRAGILE | 20.18 | -83.18 | -6.62 | 46.34 | oui | non | non | 20.08 | 22.17 | 43.44 | 0.29 | oui | None
+UEC | C | REBOND FRAGILE | 5.79 | -71.48 | -6.46 | 47.47 | oui | non | non | 5.71 | 6.44 | 10.48 | -0.33 | oui | None
+2020.HK | C | CORRECTION (tendance longue haussière) | 78.55 | -11.49 | -6.32 | 43.97 | non | non | oui | 80.38 | 79.08 | 76.53 | -0.9 | non | 0.56
+1211.HK | C | BAISSIER | 55.65 | -50.88 | -5.92 | 42.26 | non | non | non | 56.02 | 62.72 | 83.53 | -1.13 | oui | 0.56
+1810.HK | C | BAISSIER | 24.02 | -40.74 | -9.77 | 40.98 | non | non | non | 24.56 | 26.61 | 27.81 | -2.31 | oui | 0.63
+3750.HK | C | BAISSIER | 299.8 | -62.24 | -6.31 | 40.35 | non | non | non | 303.77 | 333.93 | 552.02 | -0.92 | oui | 0.46
+BABA | C | BAISSIER | 81.58 | -54.86 | -7.4 | 35.15 | non | non | non | 85.29 | 91.74 | 112.46 | -0.85 | oui | 0.55
+KWEB | C | BAISSIER | 21.66 | -42.49 | -0.69 | 44.62 | non | non | non | 21.81 | 22.48 | 25.84 | 0.69 | oui | None
+MNSO | C | BAISSIER | 9.04 | -56.18 | -9.33 | 37.18 | non | non | non | 9.68 | 10.17 | 12.0 | -1.83 | non | 0.86
+MP | C | BAISSIER | 42.75 | -41.77 | 15.14 | 61.27 | oui | oui | non | 37.67 | 37.47 | 50.2 | 3.54 | non | None
+NIO | C | BAISSIER | 2.51 | -64.09 | -13.75 | 43.01 | non | non | non | 2.55 | 2.85 | 4.44 | -1.2 | oui | 0.72
+SMR | C | BAISSIER | 3.0 | -86.51 | -19.35 | 40.68 | non | non | non | 3.08 | 4.09 | 8.5 | -4.19 | non | 1.32
+VKTX | C | BAISSIER | 28.18 | -34.56 | -13.61 | 41.34 | non | non | non | 33.78 | 29.84 | 32.27 | -1.79 | oui | None
+9618.HK | H | REPRISE | 107.1 | -19.11 | 0.75 | 57.2 | oui | oui | non | 103.91 | 103.75 | 110.87 | 1.06 | oui | 0.79
+AIR.PA | H | REPRISE | 208.85 | -5.46 | 7.97 | 60.39 | oui | oui | oui | 202.04 | 199.4 | 190.87 | 1.98 | oui | 0.46
+AMZN | H | REPRISE | 273.97 | -4.56 | 5.88 | 63.65 | oui | oui | oui | 261.22 | 257.78 | 251.93 | 2.2 | oui | None
+AVGO | H | REPRISE | 398.11 | -21.55 | 22.46 | 66.17 | oui | oui | oui | 359.19 | 340.06 | 370.53 | 6.63 | oui | None
+CBRS | H | REPRISE | 119.14 | -68.14 | 19.77 | 50.65 | oui | oui | — | 118.52 | 108.11 | None | 7.39 | oui | None
+CEG | H | REPRISE | 278.47 | -22.24 | 16.03 | 61.1 | oui | oui | oui | 257.23 | 256.82 | 270.85 | 4.08 | oui | 0.85
+EXA.PA | H | REPRISE | 129.9 | -18.1 | 2.69 | 72.15 | oui | oui | oui | 128.66 | 126.87 | 124.03 | 0.68 | oui | 1.6
+GEV | H | REPRISE | 809.05 | -32.32 | 4.72 | 54.54 | oui | oui | non | 774.58 | 794.16 | 945.72 | 2.61 | oui | None
+HO.PA | H | REPRISE | 286.7 | -0.59 | 20.06 | 77.85 | oui | oui | oui | 269.01 | 245.68 | 240.01 | 4.88 | oui | 0.71
+ISRG | H | REPRISE | 432.39 | -28.26 | 1.12 | 55.78 | oui | oui | oui | 417.66 | 429.08 | 416.43 | 0.36 | oui | None
+LMT | H | REPRISE | 627.56 | -18.09 | 3.13 | 61.3 | oui | oui | oui | 609.23 | 601.39 | 559.64 | 0.91 | oui | None
+PLTR | H | REPRISE | 208.42 | -2.06 | 22.14 | 69.62 | oui | oui | oui | 190.43 | 180.37 | 159.12 | 5.67 | oui | None
+RHM.DE | H | REPRISE | 859.2 | -56.22 | 8.32 | 59.95 | oui | oui | non | 798.17 | 848.85 | 1094.69 | 2.35 | oui | 0.75
+SOI.PA | H | REPRISE | 110.35 | -44.73 | 8.99 | 52.55 | oui | oui | non | 107.56 | 107.33 | 117.37 | 3.72 | oui | 0.58
+TLN | H | REPRISE | 444.62 | -1.04 | 19.38 | 71.13 | oui | oui | oui | 391.48 | 367.27 | 351.68 | 4.95 | oui | None
+CVX.US | H | HAUSSIER EN CONSOLIDATION | 215.04 | -9.05 | 1.42 | 60.27 | oui | oui | oui | 206.24 | 213.3 | 198.74 | -0.04 | non | None
+FRO | H | HAUSSIER EN CONSOLIDATION | 54.36 | -8.96 | 12.27 | 66.12 | oui | oui | oui | 47.94 | 48.51 | 42.31 | 2.19 | non | 0.62
+CELH | H | STABILISATION | 33.22 | -43.88 | 3.26 | 49.91 | non | oui | oui | 34.09 | 31.67 | 31.47 | 3.32 | oui | None
+COHR | H | STABILISATION | 247.21 | -43.68 | 1.73 | 49.3 | non | oui | non | 256.41 | 231.33 | 294.78 | 4.21 | oui | None
+RGTI | H | STABILISATION | 10.6 | -62.18 | 19.37 | 49.35 | non | oui | non | 10.9 | 10.47 | 15.5 | 6.3 | oui | 1.37
+AMD | H | REBOND FRAGILE | 476.89 | -27.58 | 11.28 | 51.57 | oui | non | oui | 458.28 | 480.21 | 465.17 | 3.61 | oui | None
+ETN | H | REBOND FRAGILE | 333.46 | -29.96 | 0.74 | 49.19 | oui | non | non | 331.62 | 344.14 | 391.61 | 0.89 | oui | None
+INTC | H | REBOND FRAGILE | 57.49 | -60.15 | -2.43 | 47.65 | oui | non | non | 57.02 | 62.36 | 89.77 | 0.65 | oui | None
+JPM | H | REBOND FRAGILE | 311.17 | -15.51 | -3.47 | 48.67 | oui | non | non | 308.47 | 322.84 | 326.67 | -0.72 | non | None
+NVDA | H | REBOND FRAGILE | 139.99 | -42.46 | -7.67 | 46.32 | oui | non | non | 136.53 | 162.92 | 197.7 | -1.98 | non | None
+REMX | H | REBOND FRAGILE | 47.11 | -57.74 | 2.77 | 52.06 | oui | non | non | 45.79 | 47.98 | 74.12 | 1.07 | oui | 1.15
+RR | H | REBOND FRAGILE | 0.69 | -87.71 | -3.69 | 49.24 | oui | non | non | 0.64 | 0.79 | 1.71 | 2.79 | non | None
+SOXX | H | REBOND FRAGILE | 139.91 | -35.99 | 1.44 | 48.76 | oui | non | non | 138.89 | 145.34 | 162.73 | 1.46 | oui | None
+UNH | H | REBOND FRAGILE | 353.95 | -23.05 | -0.17 | 49.63 | oui | non | non | 349.94 | 372.35 | 377.66 | 0.15 | oui | None
+VG | H | REBOND FRAGILE | 11.73 | -33.39 | -4.4 | 52.01 | oui | non | non | 11.39 | 12.2 | 13.05 | -0.96 | non | None
+XLF | H | REBOND FRAGILE | 55.96 | -6.73 | -1.6 | 53.28 | oui | non | oui | 55.26 | 56.21 | 54.46 | -0.31 | non | None
+XOM | H | REBOND FRAGILE | 162.88 | -13.57 | 1.1 | 57.16 | oui | non | oui | 157.59 | 164.79 | 157.36 | 0.21 | non | None
+VRTX | H | CORRECTION (tendance longue haussière) | 522.52 | -11.29 | 2.44 | 48.97 | non | non | oui | 525.34 | 529.31 | 489.4 | -0.44 | oui | 0.28
+9866.HK | H | BAISSIER | 19.91 | -63.7 | -10.72 | 42.88 | non | non | non | 20.29 | 22.54 | 35.17 | -0.7 | oui | 0.56
+AAOI | H | BAISSIER | 30.79 | -86.81 | -26.71 | 35.14 | non | non | non | 35.46 | 46.99 | 108.86 | -4.98 | non | None
+CRDO | H | BAISSIER | 89.47 | -70.95 | -25.63 | 40.08 | non | non | non | 96.19 | 120.17 | 180.1 | -4.47 | non | None
+EQT | H | BAISSIER | 47.71 | -30.79 | -7.0 | 44.77 | non | non | non | 48.79 | 50.78 | 53.59 | -1.47 | non | 0.38
+HON | H | BAISSIER | 236.29 | -52.4 | 5.25 | 60.79 | oui | oui | non | 228.23 | 223.44 | 300.08 | 1.03 | non | None
+KLIC | H | BAISSIER | 55.33 | -59.22 | -11.81 | 40.68 | non | non | non | 58.48 | 64.96 | 85.23 | -1.52 | oui | 0.72
+SAOC | H | BAISSIER | 26.16 | -6.37 | -1.65 | 45.76 | non | non | non | 26.41 | 26.21 | 26.52 | -0.2 | non | 0.37
+SYM | H | BAISSIER | 32.69 | -55.71 | -18.19 | 41.97 | non | non | non | 34.89 | 36.2 | 43.78 | -2.96 | non | None
+VRT | H | BAISSIER | 183.45 | -51.69 | -1.9 | 47.85 | non | non | non | 185.01 | 193.43 | 261.89 | 1.01 | oui | None
+Graphiques et données complètes : analyse_technique/ (horodatage 2026-12-29_2156)
+
+--- ALERTES DE SEUILS (seuils fixés, paliers, croisements de moyennes mobiles) ---
+VRT : 183.45 SOUS sa zone 240.0-255.0
+LITE : 624.79 SOUS son seuil de seuil 660.0 (-5.3 %)
+CRDO : 89.47 SOUS son seuil de seuil 160.0 (-44.1 %)
+CCJ : 66.34 SOUS sa zone 85.0-95.0
+AAOI : 30.79 SOUS sa zone 80.0-100.0
+FN : 339.8 SOUS sa zone 400.0-450.0
+COHR : 247.21 SOUS son seuil de vigilance 280.0 (-11.7 %)
+MRVL : 159.01 SOUS son seuil de vigilance 229.0 (-30.6 %)
+SKHY : 116.96 SOUS son seuil de vigilance 171.0 (-31.6 %)
+EQNR [D] : passe AU-DESSUS de la MM200 à la dernière clôture (39.74)
+IONQ [C] : passe AU-DESSUS de la MM50 à la dernière clôture (32.02)
+XPEV [C] : passe AU-DESSUS de la MM50 à la dernière clôture (9.29)
+3808.HK [C] : passe AU-DESSUS de la MM200 à la dernière clôture (38.9)
+0763.HK [C] : passe AU-DESSUS de la MM50 à la dernière clôture (19.2)
+RGTI [H] : passe AU-DESSUS de la MM50 à la dernière clôture (10.6)
+AMD [H] : passe SOUS la MM50 à la dernière clôture (476.89)
+CVX.US [H] : passe AU-DESSUS de la MM50 à la dernière clôture (215.04)
 
 --- ERREURS RENCONTREES ---
-Récupération du portefeuille : 401 Client Error: Unauthorized for url: https://public-api.etoro.com/api/v1/trading/info/demo/aggregate-portfolio
+Analyse technique — 9973.HK introuvable sur eToro (essayés : 9973.HK, 09973.HK, CHERY)
+Analyse technique — 6031.HK introuvable sur eToro (essayés : 6031.HK, 06031.HK)
